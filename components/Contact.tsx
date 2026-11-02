@@ -41,6 +41,23 @@ export default function Contact() {
       descripcion: fd.get("descripcion") as string,
     };
 
+    // Copia en Cun Cun: registra y califica la consulta, sin escribirle a la persona. No bloquea el envío.
+    fetch("https://cuncun.cl/api/formularios", {
+      method: "POST",
+      mode: "no-cors",
+      keepalive: true,
+      body: JSON.stringify({
+        sitio: "abogados-familia",
+        origen: "contacto",
+        nombre: payload.nombre,
+        telefono: payload.telefono,
+        email: payload.email,
+        region: payload.comuna,
+        tipo: payload.tipoConsulta,
+        descripcion: payload.descripcion,
+      }),
+    }).catch(() => {});
+
     setStatus("sending");
     try {
       // El registro en la planilla usa modo no-cors (respuesta opaca): un
