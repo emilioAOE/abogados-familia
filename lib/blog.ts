@@ -2514,6 +2514,146 @@ export const posts: Post[] = [
       { name: "Ley 19.947 de Matrimonio Civil — Ley Chile (BCN)", url: "https://www.bcn.cl/leychile/navegar?idNorma=225128" },
     ],
   },
+  // ───────────────────────── POSESIÓN EFECTIVA Y CASA HEREDADA ─────────────────────────
+  {
+    slug: "posesion-efectiva-inscripcion-casa-heredada",
+    title:
+      "Posesión efectiva y casa heredada: cómo inscribir la propiedad a nombre de los herederos",
+    metaTitle: "Posesión efectiva e inscripción de la casa heredada en Chile",
+    description:
+      "Qué es la posesión efectiva, dónde se pide (Registro Civil o tribunal), y las tres inscripciones del art. 688 del Código Civil que exige el Conservador para que los herederos puedan vender, hipotecar o adjudicarse la casa heredada.",
+    category: "Herencia y familia",
+    datePublished: "2026-12-03",
+    dateModified: "2026-12-03",
+    readingMinutes: 8,
+    keywords: [
+      "posesión efectiva casa heredada",
+      "inscripción especial de herencia",
+      "cómo inscribir una propiedad heredada",
+      "posesión efectiva Registro Civil",
+      "artículo 688 Código Civil",
+    ],
+    lead:
+      "Cuando una persona muere, sus herederos pasan a ser dueños de sus bienes **desde el mismo momento de la muerte**, pero eso no basta para disponer de la casa. Para vender, hipotecar o repartir un inmueble heredado se necesita primero la **posesión efectiva** — ante el **Registro Civil** si no hay testamento (Ley 19.903) o ante el **tribunal civil** si lo hay — y luego completar las **inscripciones del art. 688 del Código Civil** en el Conservador de Bienes Raíces. Mientras falte alguna, la propiedad sigue «a nombre del muerto» y ningún notario ni banco firmará una operación sobre ella.",
+    stats: [
+      { label: "Herencia sin testamento", value: "Posesión efectiva ante el Registro Civil (Ley 19.903)" },
+      { label: "Herencia con testamento", value: "Posesión efectiva ante el juzgado civil del último domicilio del causante" },
+      { label: "Inscripciones exigidas", value: "Tres, según el art. 688 del Código Civil" },
+      { label: "Valor del inmueble en el inventario", value: "Avalúo fiscal vigente (art. 46 de la Ley 16.271)" },
+      { label: "Plazo para pagar el impuesto a la herencia", value: "Dos años desde la delación, cuando corresponde (art. 50 de la Ley 16.271)" },
+    ],
+    blocks: [
+      { t: "h2", x: "Heredar no es lo mismo que poder disponer de la casa" },
+      {
+        t: "p",
+        x: "El Código Civil distingue entre ser **dueño** de la herencia y poder **disponer** de ella. La propiedad se transmite al fallecer el causante, y el art. 688 agrega que en ese momento la posesión de la herencia se confiere a los herederos por el solo ministerio de la ley. Pero el mismo artículo advierte que esa posesión legal **no habilita al heredero para disponer en manera alguna de un inmueble** mientras no se practiquen ciertas inscripciones. En la práctica: los hijos y el cónyuge pueden seguir viviendo en la casa, pagar sus contribuciones y cuidarla, pero no pueden venderla, hipotecarla ni adjudicársela formalmente hasta poner los papeles al día.",
+      },
+      {
+        t: "p",
+        x: "Antes de cualquier trámite conviene tener claro **qué parte de la casa es realmente herencia**. Si el causante estaba casado en sociedad conyugal y el inmueble se compró durante el matrimonio, la mitad de los gananciales pertenece al cónyuge sobreviviente por derecho propio; solo la otra mitad se hereda. Ese cálculo se explica en la guía sobre la [herencia del cónyuge sobreviviente](/blog/herencia-conyuge-sobreviviente-cuanto-hereda-y-la-casa) y en la de [liquidación de la sociedad conyugal](/blog/liquidacion-sociedad-conyugal-como-se-reparten-los-bienes).",
+      },
+      { t: "h2", x: "Paso 1: la posesión efectiva" },
+      {
+        t: "p",
+        x: "La posesión efectiva es la resolución que **reconoce quiénes son los herederos** y deja constancia del inventario de bienes. Dónde se pide depende de si hubo testamento:",
+      },
+      {
+        t: "ul",
+        x: [
+          "**Sin testamento (herencia intestada) abierta en Chile**: se tramita ante el **Servicio de Registro Civil e Identificación**, según la Ley 19.903. Cualquiera de los herederos puede presentar la solicitud por todos, incluso en línea, indicando los herederos conocidos y un **inventario valorado** de los bienes. El Registro Civil dicta una resolución, publica un extracto y la inscribe en el **Registro Nacional de Posesiones Efectivas**.",
+          "**Con testamento (herencia testada)**: se pide ante el **juzgado civil** correspondiente al último domicilio del causante, conforme al Código de Procedimiento Civil. Requiere abogado y el juez concede la posesión efectiva a los herederos que el testamento instituye, respetando las asignaciones forzosas.",
+        ],
+      },
+      {
+        t: "note",
+        x: "En el inventario, los inmuebles se valoran según su **avalúo fiscal vigente** (art. 46 de la Ley 16.271), no por su precio comercial. Ese valor sirve para determinar el arancel del trámite y si la herencia paga **impuesto a las herencias**, que se declara ante el SII y debe pagarse dentro de **dos años** desde la delación (art. 50 de la misma ley). Omitir bienes en el inventario no ahorra nada: obliga después a una posesión efectiva complementaria.",
+      },
+      { t: "h2", x: "Paso 2: las tres inscripciones del art. 688" },
+      {
+        t: "p",
+        x: "Con la posesión efectiva concedida empieza la parte que más se olvida: dejar el inmueble inscrito en el **Conservador de Bienes Raíces**. El art. 688 del Código Civil exige tres inscripciones sucesivas:",
+      },
+      {
+        t: "ol",
+        x: [
+          "**Inscripción de la posesión efectiva**: la resolución del Registro Civil queda inscrita en el Registro Nacional de Posesiones Efectivas; el decreto judicial, en cambio, se inscribe en el Conservador de la comuna donde fue pronunciado, junto con el testamento.",
+          "**Inscripción especial de herencia**: se practica en el Conservador de la comuna donde está **cada inmueble** heredado. Con ella la propiedad pasa a figurar a nombre de **todos los herederos en común**. Desde este momento pueden **disponer de consuno**, es decir, vender o hipotecar si firman todos.",
+          "**Inscripción de la adjudicación**: cuando en la partición la casa se asigna a uno o varios herederos determinados, ese acto se inscribe a su nombre. Sin ella, el heredero no puede disponer **por sí solo** del inmueble que le tocó.",
+        ],
+      },
+      {
+        t: "table",
+        head: ["Etapa", "Qué permite", "Qué no permite todavía"],
+        rows: [
+          ["Solo la muerte del causante", "Usar y conservar la casa", "Vender, hipotecar o arrendar a largo plazo con seguridad"],
+          ["Posesión efectiva inscrita", "Acreditar quiénes son herederos ante bancos y terceros", "Disponer del inmueble"],
+          ["Inscripción especial de herencia", "Vender o hipotecar si firman todos los herederos", "Que uno solo venda la casa completa"],
+          ["Inscripción de la adjudicación", "Que el adjudicatario disponga solo de la casa", "—"],
+        ],
+      },
+      { t: "h2", x: "Paso 3: la partición y la adjudicación de la casa" },
+      {
+        t: "p",
+        x: "Con la inscripción especial de herencia, la casa pertenece a una **comunidad hereditaria**. Nadie está obligado a permanecer en ella (art. 1317 del Código Civil): la partición puede hacerse de común acuerdo, por escritura pública, o ante un juez partidor si hay conflicto. Es en la partición donde el cónyuge o conviviente civil sobreviviente puede invocar el **derecho de adjudicación preferente** de la vivienda familiar (art. 1337 regla 10ª), y donde se resuelve si la casa queda para uno de los herederos que compensa a los demás o se vende para repartir el precio.",
+      },
+      {
+        t: "p",
+        x: "Si la decisión es vender, el orden de las inscripciones determina **cuándo** se puede firmar la compraventa y quiénes deben comparecer. Cuando hay apuro — un comprador esperando, deudas que vencen o un heredero en el extranjero — conviene revisar las alternativas para [vender una propiedad heredada que aún no tiene posesión efectiva](https://www.resuelvepropiedades.cl/blog/vender-propiedad-herencia-sin-posesion-efectiva/), porque hay figuras como la cesión de derechos hereditarios que permiten avanzar mientras se completa el trámite, con sus propios costos y riesgos.",
+      },
+      { t: "h2", x: "Errores frecuentes con la casa heredada" },
+      {
+        t: "ul",
+        x: [
+          "**Dejar pasar los años**: la posesión efectiva no tiene un plazo de caducidad, pero el impuesto a las herencias sí tiene plazo de pago, y mientras más tiempo pasa más probable es que muera otro heredero y haya que tramitar una segunda herencia encadenada.",
+          "**Olvidar un heredero**: un hijo no reconocido formalmente o de una relación anterior sigue siendo heredero. Si se omite, la posesión efectiva puede modificarse y los actos posteriores quedan expuestos a reclamos.",
+          "**Confundir la inscripción especial con la adjudicación**: tener la casa a nombre de «la sucesión» no significa que pertenezca a quien vive en ella. Hasta la partición, todos son comuneros.",
+          "**Aceptar sin revisar las deudas**: los herederos responden de las deudas del causante. Si hay dudas, se puede aceptar con **beneficio de inventario** (art. 1247 del Código Civil), que limita la responsabilidad al valor de lo heredado.",
+          "**No revisar hipotecas ni embargos**: antes de partir conviene pedir al Conservador el certificado de **hipotecas y gravámenes** y el de **dominio vigente**. Si la casa tenía un crédito hipotecario, hay que revisar si existía un seguro de desgravamen asociado.",
+        ],
+      },
+      { t: "h2", x: "Cuando hay hijos menores entre los herederos" },
+      {
+        t: "p",
+        x: "Si alguno de los herederos es menor de edad, actúa representado por su padre o madre, pero la ley pone límites para proteger su patrimonio: la venta o gravamen de inmuebles del hijo requiere **autorización judicial** (art. 255 del Código Civil), y la partición en que tiene interés queda sujeta a aprobación del tribunal. Esto suele coincidir con otras decisiones de familia — con quién vivirá el niño, cómo se cubrirán sus gastos — que conviene ordenar en paralelo; la guía de [cuidado personal de los hijos](/blog/cuidado-personal-de-los-hijos) explica ese otro frente.",
+      },
+    ],
+    faq: [
+      {
+        q: "¿Qué es la posesión efectiva?",
+        a: "Es la resolución que reconoce quiénes son los herederos de una persona fallecida y registra el inventario de sus bienes. Sin ella los herederos no pueden disponer de los inmuebles ni retirar fondos a nombre del causante.",
+      },
+      {
+        q: "¿Dónde se pide la posesión efectiva de una casa heredada?",
+        a: "Si no hay testamento, ante el Registro Civil conforme a la Ley 19.903. Si hay testamento, ante el juzgado civil del último domicilio del causante. La posesión efectiva comprende todos los bienes de la herencia, no solo la casa.",
+      },
+      {
+        q: "¿Con la posesión efectiva ya puedo vender la casa?",
+        a: "No basta. Además debe practicarse la inscripción especial de herencia en el Conservador de Bienes Raíces donde está el inmueble (art. 688 del Código Civil). Con ella pueden vender todos los herederos de común acuerdo; para que uno solo venda, la casa tiene que habérsele adjudicado e inscrito a su nombre.",
+      },
+      {
+        q: "¿Hay plazo para tramitar la posesión efectiva?",
+        a: "La ley no fija un plazo de caducidad para pedirla, pero el impuesto a las herencias, cuando corresponde, debe pagarse dentro de dos años desde la delación (art. 50 de la Ley 16.271). Postergar el trámite también complica las cosas si fallece otro heredero.",
+      },
+      {
+        q: "¿Cómo se valora la casa en la posesión efectiva?",
+        a: "Por su avalúo fiscal vigente, según el art. 46 de la Ley 16.271. No se usa el valor comercial ni una tasación bancaria.",
+      },
+      {
+        q: "¿Qué pasa si la casa heredada tiene deudas o hipoteca?",
+        a: "Los herederos suceden en las deudas del causante. Para limitar la responsabilidad al valor de lo heredado, puede aceptarse la herencia con beneficio de inventario (art. 1247 del Código Civil). La hipoteca sigue gravando el inmueble aunque cambie de dueño.",
+      },
+    ],
+    related: [
+      "herencia-conyuge-sobreviviente-cuanto-hereda-y-la-casa",
+      "liquidacion-sociedad-conyugal-como-se-reparten-los-bienes",
+      "regimen-de-bienes-matrimonio-chile",
+    ],
+    sources: [
+      { name: "Código Civil, arts. 688, 1247, 1317 y 1337 — Ley Chile (BCN)", url: "https://www.bcn.cl/leychile/navegar?idNorma=172986" },
+      { name: "Ley 19.903 sobre procedimiento para el otorgamiento de la posesión efectiva — Ley Chile (BCN)", url: "https://www.bcn.cl/leychile/navegar?idLey=19903" },
+      { name: "Ley 16.271 de impuesto a las herencias, asignaciones y donaciones — Ley Chile (BCN)", url: "https://www.bcn.cl/leychile/navegar?idLey=16271" },
+    ],
+  },
 ];
 
 export function getPost(slug: string): Post | undefined {
