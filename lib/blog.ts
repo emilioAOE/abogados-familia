@@ -2654,6 +2654,159 @@ export const posts: Post[] = [
       { name: "Ley 16.271 de impuesto a las herencias, asignaciones y donaciones — Ley Chile (BCN)", url: "https://www.bcn.cl/leychile/navegar?idLey=16271" },
     ],
   },
+  // ─────────────── COBRO DE DEUDA DE ALIMENTOS CON CUENTAS BANCARIAS Y AFP ───────────────
+  {
+    slug: "cobro-deuda-pension-alimentos-cuentas-bancarias-afp",
+    title:
+      "Cobro de deuda de pensión de alimentos con cuentas bancarias y fondos de la AFP (Ley 21.484)",
+    metaTitle: "Deuda de pensión de alimentos: cobro con cuentas y AFP",
+    description:
+      "Cómo funciona el procedimiento especial de cobro de la Ley 21.484: búsqueda de cuentas bancarias, APV e inversiones del deudor, retención de fondos, pago con la cuenta de la AFP (topes de 50%, 80% y 90%) y plazos que debe cumplir el tribunal.",
+    category: "Pensión de alimentos",
+    datePublished: "2026-12-10",
+    dateModified: "2026-12-10",
+    readingMinutes: 8,
+    keywords: [
+      "cobro deuda pensión de alimentos AFP",
+      "ley 21.484 pago efectivo deudas de alimentos",
+      "retención cuentas bancarias pensión de alimentos",
+      "procedimiento especial de cobro de alimentos",
+      "pagar deuda de alimentos con fondos de pensiones",
+    ],
+    lead:
+      "Desde la **Ley 21.484** (vigente desde mayo de 2023), una deuda de pensión de alimentos ya **liquidada** se puede pagar directamente con el dinero que el deudor tenga en **cuentas bancarias, ahorro previsional voluntario (APV) e inversiones**. El tribunal de familia investiga su patrimonio **bajo reserva** a través de la interconexión con la CMF y el SII, retiene los fondos y ordena transferirlos a la cuenta del alimentario. Si no hay dinero suficiente y se deben **al menos 3 pensiones**, se puede pedir el pago con la **cuenta obligatoria de la AFP**, con topes del **50%, 80% o 90%** según cuán cerca esté el deudor de la edad de jubilación. Contra la resolución que ordena el pago **no procede recurso alguno**.",
+    stats: [
+      { label: "Ley aplicable", value: "Ley 21.484, que agregó los arts. 19 quáter a 19 octies a la Ley 14.908" },
+      { label: "Requisito base", value: "Alimentos decretados por resolución firme y deuda liquidada" },
+      { label: "Fondos que se buscan", value: "Cuentas bancarias, APV e instrumentos financieros o de inversión" },
+      { label: "Pago con la AFP", value: "Al menos 3 pensiones adeudadas, continuas o discontinuas (art. 19 quinquies)" },
+      { label: "Tope sobre la cuenta AFP", value: "50%, 80% o 90% según los años que falten para la edad de jubilación" },
+      { label: "Recursos contra la orden de pago", value: "No procede recurso alguno (art. 19 octies)" },
+    ],
+    blocks: [
+      { t: "h2", x: "Qué cambió con la Ley 21.484" },
+      {
+        t: "p",
+        x: "Durante años, cobrar una pensión impaga dependía casi por completo de que el deudor tuviera un **empleador** a quien ordenarle la retención o de que el arresto nocturno lo presionara a pagar. Quien trabajaba de forma independiente o mantenía sus ahorros en el banco podía acumular deuda sin que esos fondos se tocaran. La **Ley 21.484 sobre responsabilidad parental y pago efectivo de deudas de pensiones de alimentos**, publicada el 7 de septiembre de 2022, cambió ese escenario: modificó la **Ley 14.908** para que el tribunal salga a **buscar el dinero del deudor** y pague la deuda con él, sin esperar que este colabore.",
+      },
+      {
+        t: "p",
+        x: "Este procedimiento complementa — no reemplaza — los apremios que ya existían. La [retención judicial por el empleador](/blog/retencion-judicial-pension-alimentos-empleador), el arresto nocturno, el arraigo y la inscripción en el [Registro Nacional de Deudores](/blog/registro-nacional-de-deudores) siguen vigentes y pueden usarse en paralelo. Lo nuevo es que el **patrimonio financiero** del alimentante dejó de estar fuera del alcance de la causa de alimentos.",
+      },
+      { t: "h2", x: "Requisitos para iniciar el procedimiento especial de cobro" },
+      {
+        t: "ul",
+        x: [
+          "**Pensión decretada por resolución que cause ejecutoria**: una sentencia firme o un acuerdo aprobado por el tribunal, a favor del cónyuge, de los descendientes o de los ascendientes (números 1, 2 y 3 del art. 321 del Código Civil).",
+          "**Deuda liquidada**: el tribunal debe haber practicado la liquidación de las pensiones impagas en la misma causa. Sin liquidación no hay un monto cierto que cobrar; por eso, el primer paso siempre es pedirla.",
+          "**Fondos no conocidos**: el art. 16 N° 3 de la Ley 14.908 obliga al juez a ordenar la retención de los fondos del deudor en cuentas e instrumentos financieros, resolviendo en **cinco días hábiles**. Si no se sabe dónde están esos fondos, se aplica el procedimiento especial de los arts. 19 quáter y siguientes.",
+        ],
+      },
+      {
+        t: "note",
+        x: "Para contar las mensualidades que habilitan el procedimiento, la ley solo considera las devengadas e impagas **después de su entrada en vigencia**. Pero las pensiones adeudadas antes **sí se suman** al cálculo del total de la deuda que se cobra (artículo segundo transitorio de la Ley 21.484).",
+      },
+      { t: "h2", x: "Paso a paso: cómo el tribunal busca y cobra los fondos" },
+      {
+        t: "ol",
+        x: [
+          "**Investigación del patrimonio bajo reserva**: el tribunal revisa, dentro de **tres días hábiles**, los sistemas de interconexión que mantiene con la Comisión para el Mercado Financiero (CMF), el Servicio de Impuestos Internos y otros servicios del Estado, buscando cuentas bancarias, cuentas de ahorro previsional voluntario e instrumentos financieros o de inversión a nombre del deudor.",
+          "**Oficio a los bancos e instituciones**: si encuentra fondos, en un plazo de **cinco días hábiles** desde el inicio de la investigación ordena oficiar a esas entidades, que tienen **diez días hábiles** para informar saldos y movimientos.",
+          "**Retención cautelar**: la misma resolución decreta la retención de los fondos hasta el monto total de la deuda exigible. Se notifica **primero al banco y después al deudor**, precisamente para que no alcance a retirar el dinero.",
+          "**Orden de pago**: recibida la información, el tribunal tiene **tres días hábiles** para dictar la resolución que individualiza las cuentas, el monto y el porcentaje que se paga con cada una, y la cuenta bancaria del alimentario donde se deposita.",
+          "**Transferencia**: notificada la orden, la institución tiene **quince días hábiles** para transferir. Si no lo hace, queda expuesta a las sanciones del art. 18 de la Ley 14.908.",
+        ],
+      },
+      {
+        t: "p",
+        x: "Si la retención alcanza una suma mayor que la deuda, el deudor puede pedir la liberación del exceso una vez pagada íntegramente. Para decidir qué fondos se mantienen retenidos, la ley prefiere primero el dinero en cuentas bancarias y APV, y luego los instrumentos cuya liquidación sea más sencilla.",
+      },
+      { t: "h2", x: "Pago con los fondos de la AFP: cuándo procede y con qué límites" },
+      {
+        t: "p",
+        x: "El art. 19 quinquies regula una vía **extraordinaria**. Si se adeudan **al menos tres pensiones, continuas o discontinuas**, y el deudor no tiene fondos en el banco o los que tiene no alcanzan, la parte alimentaria puede pedir al tribunal que consulte, por interconexión con la AFP, el saldo de la **cuenta de capitalización individual de cotizaciones obligatorias** del deudor. La AFP queda notificada de la **prohibición de que el deudor se cambie de administradora**, y el tribunal debe obtener la información y dictar la orden de pago dentro de **tres días hábiles** desde la solicitud.",
+      },
+      {
+        t: "table",
+        head: ["Años que le faltan al deudor para la edad de jubilación", "Máximo que puede pagarse con su cuenta obligatoria"],
+        rows: [
+          ["15 años o menos", "50% de los fondos acumulados"],
+          ["Más de 15 y menos de 30 años", "80% de los fondos acumulados"],
+          ["Más de 30 años", "90% de los fondos acumulados"],
+        ],
+      },
+      {
+        t: "ul",
+        x: [
+          "La AFP liquida las cuotas necesarias al **valor cuota del día en que es notificada** y paga en la cuenta indicada por el tribunal dentro de **cinco días hábiles**; si no cumple, responde **solidariamente** de la deuda dentro de esos topes.",
+          "Lo pagado **no constituye renta ni remuneración** para ningún efecto legal y la AFP no puede cobrar comisiones ni descuentos sobre ese monto.",
+          "**Excepción**: si el deudor ya recibe una pensión de **vejez o invalidez** del sistema del DL 3.500, la deuda no puede pagarse con su cuenta de capitalización individual.",
+        ],
+      },
+      { t: "h2", x: "Si el deudor tiene más de un hijo con pensión impaga" },
+      {
+        t: "p",
+        x: "Al iniciar la búsqueda, el tribunal revisa si el mismo alimentante debe pensiones a otras personas. Si es así, todas las deudas se conocen en **un solo proceso** ante el tribunal de la causa vigente más antigua, que **prorratea** los fondos encontrados entre los distintos alimentarios. Los que no pidieron el procedimiento también reciben su parte si tienen al menos **una mensualidad adeudada**. Con fondos bancarios, el pago íntegro no puede exceder de **veinticinco días hábiles** desde el inicio de la investigación.",
+      },
+      { t: "h2", x: "Otros efectos de la Ley 21.484 que conviene conocer" },
+      {
+        t: "ul",
+        x: [
+          "**Rebaja o cese bloqueados**: el tribunal debe declarar **inadmisible** la demanda de rebaja o cese de la pensión si el deudor tiene inscripción vigente en el Registro Nacional de Deudores, salvo antecedentes calificados. Quien piense [rebajar la pensión](/blog/como-rebajar-la-pension-de-alimentos) debe hacerlo antes de acumular deuda.",
+          "**Garantías de cumplimiento**: en el inciso primero del art. 10 de la Ley 14.908, que trata de las garantías que el juez puede exigir al deudor para asegurar el pago, la expresión «podrá también» fue reemplazada por «deberá».",
+          "**Registro de Prófugos**: el deudor declarado rebelde con orden de arresto vigente se incorpora al Registro Nacional de Prófugos de la Justicia (Ley 20.593).",
+          "**Sin derecho a pedir alimentos al hijo**: el padre o la madre que no haya pagado una pensión judicialmente decretada no puede, a su vez, demandar alimentos a ese hijo (art. 324 del Código Civil).",
+          "**Candidaturas**: no pueden ser candidatos a gobernador regional, consejero regional, alcalde o concejal quienes tengan inscripción vigente en el Registro de Deudores.",
+        ],
+      },
+      { t: "h2", x: "Qué hacer si te deben la pensión" },
+      {
+        t: "p",
+        x: "El orden práctico es: pedir la **liquidación** de la deuda en la causa, solicitar que se apliquen el art. 16 N° 3 y el procedimiento de los arts. 19 quáter y siguientes, y — si el banco no alcanza y ya hay tres pensiones impagas — pedir expresamente el pago con la cuenta de la AFP, que no se activa sola sino **a solicitud de la parte alimentaria**. Mantén a mano el RIT de la causa y una cuenta bancaria a tu nombre o del hijo para recibir los pagos. Si estás en la etapa anterior, sin saber todavía por dónde partir, esta guía sobre [qué hacer cuando no te pagan la pensión de alimentos](https://cuncun.cl/guias/no-pagan-la-pension-de-alimentos-que-hacer) ordena los primeros pasos, y la de [qué pasa si no se paga la pensión](/blog/que-pasa-si-no-pago-la-pension-de-alimentos) resume el resto de los apremios disponibles.",
+      },
+      {
+        t: "p",
+        x: "Si eres el **deudor**, conviene saber que la búsqueda de fondos es reservada y que la retención se notifica primero al banco: no hay forma práctica de anticiparse retirando el dinero. Lo razonable es regularizar con un **acuerdo de pago serio y suficiente** aprobado por el tribunal, o pedir la rebaja de la pensión **antes** de quedar inscrito en el Registro, cuando todavía es admisible.",
+      },
+    ],
+    faq: [
+      {
+        q: "¿Me pueden sacar plata del banco por deuda de pensión de alimentos?",
+        a: "Sí. Con la deuda liquidada, el tribunal investiga bajo reserva las cuentas bancarias, el APV y las inversiones del deudor, retiene los fondos hasta el monto de la deuda y ordena transferirlos a la cuenta del alimentario (arts. 16 N° 3 y 19 quáter de la Ley 14.908, introducidos por la Ley 21.484).",
+      },
+      {
+        q: "¿Se puede pagar la deuda de alimentos con los fondos de la AFP?",
+        a: "Sí, de forma extraordinaria: si se deben al menos tres pensiones y los fondos bancarios no existen o no alcanzan, la parte alimentaria puede pedir el pago con la cuenta obligatoria de la AFP del deudor, con un tope de 50%, 80% o 90% del saldo según cuántos años le falten para la edad de jubilación.",
+      },
+      {
+        q: "¿Qué pasa si el deudor ya está pensionado?",
+        a: "Si recibe una pensión de vejez o invalidez del sistema de AFP, la deuda no puede pagarse con su cuenta de capitalización individual. Sí pueden usarse otros fondos y los demás apremios de la Ley 14.908.",
+      },
+      {
+        q: "¿El deudor puede apelar la orden de pago?",
+        a: "No. El art. 19 octies de la Ley 14.908 establece que contra las resoluciones que ordenan el pago en este procedimiento no procede recurso alguno. Las objeciones deben hacerse antes, al discutir la liquidación de la deuda.",
+      },
+      {
+        q: "¿El deudor se entera de que le están buscando las cuentas?",
+        a: "La investigación del patrimonio es reservada, y la retención se notifica primero al banco o institución y solo después al deudor, para evitar que retire los fondos.",
+      },
+      {
+        q: "¿Sirven las deudas anteriores a mayo de 2023?",
+        a: "Para contar las mensualidades que habilitan el procedimiento se consideran solo las posteriores a la vigencia de la Ley 21.484, pero las pensiones adeudadas antes sí se incluyen en el monto total que se cobra.",
+      },
+    ],
+    related: [
+      "que-pasa-si-no-pago-la-pension-de-alimentos",
+      "registro-nacional-de-deudores",
+      "retencion-judicial-pension-alimentos-empleador",
+    ],
+    sources: [
+      { name: "Ley 21.484 sobre responsabilidad parental y pago efectivo de deudas de pensiones de alimentos — Ley Chile (BCN)", url: "https://www.bcn.cl/leychile/navegar?idNorma=1181003" },
+      { name: "Ley 14.908 sobre abandono de familia y pago de pensiones alimenticias — Ley Chile (BCN)", url: "https://www.bcn.cl/leychile/navegar?idNorma=27977" },
+      { name: "Ley 21.389 que crea el Registro Nacional de Deudores de Pensiones de Alimentos — Ley Chile (BCN)", url: "https://www.bcn.cl/leychile/navegar?idNorma=1168463" },
+      { name: "Decreto Ley 3.500 de 1980, sistema de pensiones — Ley Chile (BCN)", url: "https://www.bcn.cl/leychile/navegar?idNorma=7147" },
+    ],
+  },
 ];
 
 export function getPost(slug: string): Post | undefined {
