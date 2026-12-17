@@ -2807,6 +2807,150 @@ export const posts: Post[] = [
       { name: "Decreto Ley 3.500 de 1980, sistema de pensiones — Ley Chile (BCN)", url: "https://www.bcn.cl/leychile/navegar?idNorma=7147" },
     ],
   },
+  // ─────────────── WHATSAPP COMO PRUEBA EN JUICIOS DE FAMILIA ───────────────
+  {
+    slug: "whatsapp-como-prueba-juicio-de-familia",
+    title:
+      "WhatsApp como prueba en un juicio de familia: pensión de alimentos, cuidado personal y visitas",
+    metaTitle: "WhatsApp como prueba en un juicio de familia en Chile",
+    description:
+      "Cómo usar los chats de WhatsApp como antecedente en un juicio de pensión de alimentos, cuidado personal o relación directa y regular: qué aportan, cómo guardarlos completos, cómo se ofrecen en la audiencia y cuáles son sus límites.",
+    category: "Relación directa y regular",
+    datePublished: "2026-12-17",
+    dateModified: "2026-12-17",
+    readingMinutes: 8,
+    keywords: [
+      "whatsapp como prueba juicio de familia",
+      "chats de whatsapp prueba pensión de alimentos",
+      "pantallazos whatsapp tribunal de familia",
+      "prueba cuidado personal whatsapp",
+      "incumplimiento régimen de visitas prueba whatsapp",
+    ],
+    lead:
+      "Sí: los chats de WhatsApp **pueden presentarse como prueba** en un juicio de familia. La **Ley 19.968** permite probar los hechos pertinentes **por cualquier medio producido conforme a la ley** (art. 28) y el juez los valora según la **sana crítica** (art. 32). Sirven, por ejemplo, para mostrar gastos del hijo que el otro progenitor reconoce, visitas canceladas a última hora o acuerdos informales de pago. Pero un pantallazo aislado pesa poco: conviene guardar la **conversación completa**, con fechas y contexto, y entender que ningún respaldo técnico reemplaza la evaluación que hace el tribunal. Además, el chat debe ser **propio** u obtenido lícitamente: el juez excluye la prueba obtenida con infracción de garantías fundamentales (art. 31).",
+    stats: [
+      { label: "Libertad de prueba", value: "Cualquier medio producido conforme a la ley (art. 28, Ley 19.968)" },
+      { label: "Cómo se valora", value: "Sana crítica: lógica, máximas de experiencia y conocimientos científicamente afianzados (art. 32)" },
+      { label: "Exclusión de prueba", value: "Impertinente, sobreabundante o con infracción de garantías fundamentales (art. 31)" },
+      { label: "Cuándo se ofrece", value: "En la audiencia preparatoria, para rendirse en la audiencia de juicio" },
+      { label: "Límite constitucional", value: "Inviolabilidad de las comunicaciones privadas (art. 19 N° 5 de la Constitución)" },
+    ],
+    blocks: [
+      { t: "h2", x: "¿Sirven los chats de WhatsApp en un tribunal de familia?" },
+      {
+        t: "p",
+        x: "En la mayoría de los conflictos familiares, la comunicación entre los padres ocurre por WhatsApp: se coordinan las visitas, se piden plata para el colegio, se discuten los horarios y, muchas veces, se reconocen cosas que después se niegan en tribunales. Por eso no es raro que, al preparar una demanda de alimentos o de cuidado personal, la primera pregunta sea si esos mensajes «sirven».",
+      },
+      {
+        t: "p",
+        x: "La respuesta corta es que sí. Los procedimientos ante los juzgados de familia se rigen por la **libertad de prueba**: el art. 28 de la Ley 19.968 permite acreditar los hechos pertinentes por cualquier medio producido conforme a la ley. Un chat es, jurídicamente, un **documento electrónico**, y puede incorporarse como tal. Pero que sea admisible no significa que sea suficiente: el juez lo pondera junto con el resto de la prueba, sin una regla que le asigne un valor fijo.",
+      },
+      { t: "h2", x: "Qué pueden probar los chats según el tipo de juicio" },
+      {
+        t: "table",
+        head: ["Juicio", "Qué pueden ayudar a acreditar", "Ejemplo de mensaje útil"],
+        rows: [
+          ["Pensión de alimentos", "Gastos del hijo, aportes o falta de aportes, capacidad económica del alimentante", "«Te transfiero la mitad del colegio a fin de mes» o fotos de compras que el otro reconoce"],
+          ["Aumento o rebaja de la pensión", "Cambio en las necesidades del hijo o en los ingresos del alimentante", "Avisos de un nuevo trabajo, de un despido o de un tratamiento médico"],
+          ["Cuidado personal", "Quién se ocupa del día a día: salud, colegio, rutinas", "Coordinaciones con el colegio, controles médicos, retiros del jardín"],
+          ["Relación directa y regular", "Cumplimiento o incumplimiento del régimen, obstaculización", "Visitas canceladas a última hora, negativas a entregar al niño, reprogramaciones"],
+        ],
+      },
+      {
+        t: "p",
+        x: "En una [demanda de pensión de alimentos](/blog/pension-de-alimentos-chile), por ejemplo, la prueba central sigue siendo documental y objetiva: liquidaciones de sueldo, boletas, matrícula del colegio, cartolas. Los chats **complementan** esa prueba, mostrando por ejemplo que el otro progenitor sabía de un gasto y se comprometió a cubrirlo. En materia de [relación directa y regular](/blog/relacion-directa-y-regular-visitas), en cambio, los mensajes suelen ser la forma más directa de mostrar un patrón: diez cancelaciones en tres meses dicen más que cualquier declaración.",
+      },
+      { t: "h2", x: "Por qué un pantallazo aislado pesa poco" },
+      {
+        t: "p",
+        x: "El error más común es llegar a la audiencia con tres capturas recortadas. Una captura muestra solo una parte de la conversación, puede omitir lo que se dijo antes o después y es fácil de editar. Si la otra parte la **impugna** — diciendo que está sacada de contexto, que falta un mensaje o que nunca la escribió — el tribunal tendrá que decidir con muy poco respaldo. Por eso conviene que el chat llegue al juicio de forma que sea difícil discutir **qué se dijo y cuándo**.",
+      },
+      { t: "h2", x: "Cómo guardar los chats para que sirvan en el juicio" },
+      {
+        t: "ol",
+        x: [
+          "**Exporta la conversación completa**: WhatsApp permite exportar un chat como archivo de texto, con o sin archivos multimedia. Hazlo desde tu propio teléfono y guarda el archivo tal como se generó, sin abrirlo ni editarlo.",
+          "**Conserva el teléfono y no borres nada**: el equipo original puede ser necesario si se pide una pericia o una exhibición en la audiencia. No elimines mensajes «incómodos»: borrar selectivamente resta credibilidad.",
+          "**Haz capturas con fecha visible**, que muestren el nombre o número del contacto y la secuencia completa, no solo el mensaje que te favorece.",
+          "**Respalda la fecha y la integridad**: una opción es **certificar la conversación completa con fecha** ante un tercero que genere una huella digital del archivo y un sello de tiempo, de modo que después pueda verificarse que el chat no fue alterado desde ese momento.",
+          "**Ordena la prueba**: arma una cronología con los mensajes relevantes y su fecha. Al tribunal le sirve más un resumen claro con respaldo que cientos de páginas impresas sin orden.",
+        ],
+      },
+      {
+        t: "p",
+        x: "Si vas a respaldar la exportación, puedes [certificar la conversación completa con fecha](https://tintatech.com/es/herramientas/certificar-whatsapp) antes de presentar la demanda o la contestación. Ten claro qué acredita ese tipo de certificado: que el archivo **no ha cambiado** desde que se certificó (integridad) y **desde cuándo existe** (fecha). **No acredita la autoría**, es decir, no prueba por sí solo quién escribió cada mensaje ni que el número correspondiera a la otra parte; tampoco reemplaza a un notario ni a un perito. Y, como cualquier otra prueba, **es el tribunal de familia el que decide** si la admite y cuánto valor le da.",
+      },
+      {
+        t: "note",
+        x: "Si la otra parte niega haber escrito los mensajes, pueden ser útiles otros antecedentes que conecten el número con esa persona: que lo haya usado en el mismo juicio, en la mediación o con el colegio; testigos que reciban mensajes de ese número; o, en casos discutidos, una pericia informática al teléfono.",
+      },
+      { t: "h2", x: "Cómo se presentan los chats en el juicio" },
+      {
+        t: "p",
+        x: "En el procedimiento ordinario de familia, la prueba se **ofrece en la audiencia preparatoria** y se **rinde en la audiencia de juicio**. Por eso es importante tener la prueba ordenada antes de esa primera audiencia: lo que no se ofrece a tiempo, en principio, no podrá presentarse después. Normalmente los chats se acompañan como prueba documental — impresiones, archivo exportado, certificado si lo hay — y en la audiencia de juicio pueden exhibirse o leerse en sus partes pertinentes. Si se anticipa que la otra parte impugnará su autenticidad, puede ofrecerse además una pericia.",
+      },
+      {
+        t: "p",
+        x: "Antes del juicio, en las materias de alimentos y relación directa y regular hay que pasar por la [mediación familiar obligatoria](/blog/mediacion-familiar-chile). Lo que se dice en la mediación es confidencial, pero los mensajes que ya intercambiaron los padres fuera de ella siguen siendo prueba disponible.",
+      },
+      { t: "h2", x: "Límites: lo que no debes hacer con los chats" },
+      {
+        t: "ul",
+        x: [
+          "**No revises ni copies el teléfono ajeno**: la Constitución protege la inviolabilidad de las comunicaciones privadas (art. 19 N° 5). Mensajes obtenidos entrando sin permiso al celular o la cuenta del otro progenitor pueden ser excluidos (art. 31 de la Ley 19.968) y exponerte a otras consecuencias.",
+          "**No uses el celular del hijo para espiar**: además del problema de licitud, el juez considera el **interés superior del niño**, y exponerlo al conflicto suele jugar en contra.",
+          "**No edites ni recortes con intención**: si se descubre una captura manipulada, se pierde credibilidad en todo el juicio.",
+          "**No conviertas el chat en un campo de batalla**: escribir pensando en «generar prueba», con provocaciones o mensajes agresivos, puede terminar mostrando lo contrario de lo que buscabas. Los jueces leen el tono de ambas partes.",
+          "**Cuida a los terceros**: si el chat incluye datos de otras personas (parejas nuevas, familiares), aporta solo lo pertinente.",
+        ],
+      },
+      { t: "h2", x: "Consejos prácticos según tu situación" },
+      {
+        t: "p",
+        x: "Si estás **demandando alimentos**, usa los chats para mostrar gastos reconocidos, promesas de pago incumplidas y señales de la capacidad económica del otro (un viaje, un auto nuevo), pero acompáñalos siempre con documentos. Si eres el **alimentante** y pagas en efectivo o por transferencia sin un acuerdo aprobado, los mensajes en que la otra parte reconoce los pagos pueden ser relevantes, aunque lo más seguro es pagar por la vía que el tribunal fije.",
+      },
+      {
+        t: "p",
+        x: "En juicios de [cuidado personal](/blog/cuidado-personal-de-los-hijos), lo que más pesa es quién ha estado presente en la vida diaria del niño. Los chats con el otro progenitor, con el colegio o con el pediatra pueden mostrar esa dedicación, pero el tribunal también considerará informes del consejo técnico, la opinión del niño según su edad y madurez, y otros antecedentes. En **relación directa y regular**, guarda los mensajes con cancelaciones, atrasos y negativas a entregar al niño, y anota la fecha de cada episodio: un registro ordenado facilita pedir el cumplimiento o la modificación del régimen.",
+      },
+    ],
+    faq: [
+      {
+        q: "¿Los pantallazos de WhatsApp sirven como prueba en un juicio de pensión de alimentos?",
+        a: "Sí, pueden presentarse como prueba documental, porque en los juicios de familia rige la libertad de prueba (art. 28 de la Ley 19.968). Pero un pantallazo aislado pesa poco: conviene exportar la conversación completa, conservar el teléfono y acompañarla con documentos como boletas, matrículas o liquidaciones de sueldo.",
+      },
+      {
+        q: "¿Qué pasa si la otra parte dice que los mensajes son falsos?",
+        a: "El juez valora la prueba según la sana crítica. Ayuda haber guardado la conversación completa, contar con un respaldo de integridad y fecha, y tener antecedentes que vinculen el número con esa persona. En casos discutidos puede ofrecerse una pericia informática.",
+      },
+      {
+        q: "¿Un certificado del chat prueba quién lo escribió?",
+        a: "No. Un certificado de este tipo acredita la integridad del archivo (que no cambió) y su fecha, mediante una huella digital y un sello de tiempo de un tercero. No acredita la autoría ni reemplaza a un notario o perito, y la admisibilidad y el valor de la prueba los decide el tribunal de familia.",
+      },
+      {
+        q: "¿Puedo presentar mensajes que saqué del celular de mi ex?",
+        a: "Es riesgoso. La Constitución protege la inviolabilidad de las comunicaciones privadas, y el juez de familia debe excluir la prueba obtenida con infracción de garantías fundamentales (art. 31 de la Ley 19.968). Usa solo conversaciones en las que tú participaste.",
+      },
+      {
+        q: "¿Cuándo tengo que presentar los chats?",
+        a: "En el procedimiento ordinario, la prueba se ofrece en la audiencia preparatoria y se rinde en la audiencia de juicio. Conviene tenerla ordenada desde antes de la primera audiencia.",
+      },
+      {
+        q: "¿Sirven los chats para probar que no se cumplen las visitas?",
+        a: "Sí. Los mensajes con cancelaciones, atrasos o negativas a entregar al niño ayudan a mostrar un patrón de incumplimiento u obstaculización del régimen de relación directa y regular, especialmente si se acompañan de un registro con fechas.",
+      },
+    ],
+    related: [
+      "relacion-directa-y-regular-visitas",
+      "cuidado-personal-de-los-hijos",
+      "pension-de-alimentos-chile",
+    ],
+    sources: [
+      { name: "Ley 19.968 que crea los Tribunales de Familia — Ley Chile (BCN)", url: "https://www.bcn.cl/leychile/navegar?idLey=19968" },
+      { name: "Ley 14.908 sobre abandono de familia y pago de pensiones alimenticias — Ley Chile (BCN)", url: "https://www.bcn.cl/leychile/navegar?idNorma=27977" },
+      { name: "Código Civil (cuidado personal y relación directa y regular) — Ley Chile (BCN)", url: "https://www.bcn.cl/leychile/navegar?idNorma=172986" },
+    ],
+  },
 ];
 
 export function getPost(slug: string): Post | undefined {
