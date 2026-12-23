@@ -2951,6 +2951,168 @@ export const posts: Post[] = [
       { name: "Código Civil (cuidado personal y relación directa y regular) — Ley Chile (BCN)", url: "https://www.bcn.cl/leychile/navegar?idNorma=172986" },
     ],
   },
+  // ─────────────── AUDIENCIA PREPARATORIA: CÓMO PREPARARTE ───────────────
+  {
+    slug: "audiencia-preparatoria-juicio-de-familia-como-prepararte",
+    title:
+      "Audiencia preparatoria en un juicio de familia: qué se decide, qué llevar y qué prueba ofrecer",
+    metaTitle: "Audiencia preparatoria de familia: cómo prepararte",
+    description:
+      "Qué pasa en la audiencia preparatoria de un juicio de familia en Chile, qué decide el juez, qué documentos llevar, cómo se ofrecen testigos y peritos, y qué ocurre si una de las partes no asiste.",
+    category: "Juicio de familia",
+    datePublished: "2026-12-23",
+    dateModified: "2026-12-23",
+    readingMinutes: 6,
+    keywords: [
+      "audiencia preparatoria juicio de familia",
+      "qué llevar a la audiencia preparatoria",
+      "audiencia preparatoria pensión de alimentos",
+      "prueba en juicio de familia",
+      "qué pasa si no voy a la audiencia preparatoria",
+    ],
+    lead:
+      "La **audiencia preparatoria** es la primera audiencia de un juicio de familia. En ella el juez escucha un resumen de cada posición, propone un acuerdo y, si no lo hay, fija **qué se va a discutir, qué hechos hay que probar y qué pruebas se recibirán** en la audiencia de juicio (art. 61 de la Ley 19.968). Por eso es el momento de **ofrecer toda tu prueba**: documentos, testigos y peritos. Debes ir **personalmente y con abogado**, salvo que el juez te exima. Si no vas, la audiencia se hace igual y lo que se resuelva te afecta.",
+    stats: [
+      { label: "Qué se decide", value: "Objeto del juicio, hechos a probar y pruebas admitidas (art. 61, Ley 19.968)" },
+      { label: "Aviso mínimo", value: "La citación se notifica con al menos 15 días de anticipación (art. 59)" },
+      { label: "Contestar la demanda", value: "Por escrito, al menos 5 días antes de la audiencia (art. 58)" },
+      { label: "Quiénes van", value: "Las partes en persona, con abogado, salvo excepción fundada del juez (art. 60)" },
+      { label: "Lo que sigue", value: "Audiencia de juicio, en un plazo legal máximo de 30 días (art. 61 N° 10)" },
+    ],
+    blocks: [
+      { t: "h2", x: "Para qué sirve la audiencia preparatoria" },
+      {
+        t: "p",
+        x: "Un juicio de familia ordinario tiene dos audiencias. La **preparatoria** ordena el caso. La **de juicio** recibe la prueba: ahí declaran los testigos y peritos, y se leen los documentos. Es el camino habitual en causas de alimentos, cuidado personal, relación directa y regular o divorcio unilateral.",
+      },
+      {
+        t: "p",
+        x: "No es una simple conversación con el juez. Lo que no se pide ese día es difícil de agregar después.",
+      },
+      { t: "h2", x: "Qué pasa en la audiencia, paso a paso" },
+      {
+        t: "p",
+        x: "El art. 61 de la Ley 19.968 fija el contenido. En simple, es esto:",
+      },
+      {
+        t: "ol",
+        x: [
+          "**Resumen de cada parte.** Los abogados exponen en breve la demanda y la contestación. Si hubo demanda reconvencional, también se contesta.",
+          "**Medidas urgentes.** El juez puede decretar medidas cautelares, o decidir si mantiene las que ya estaban vigentes.",
+          "**Mediación o acuerdo.** El tribunal puede proponer que el conflicto pase a [mediación familiar](/blog/mediacion-familiar-chile), y debe promover una conciliación total o parcial con bases concretas.",
+          "**Objeto del juicio y hechos a probar.** Si no hay acuerdo completo, se define qué se discute y qué debe demostrar cada uno.",
+          "**Convenciones probatorias.** Las partes pueden dar por ciertos algunos hechos, como la fecha de la separación. Esos hechos ya no se discuten en el juicio (art. 30).",
+          "**Pruebas.** Cada parte ofrece las suyas. El juez decide cuáles se admiten y puede ordenar otras.",
+          "**Fecha del juicio.** Quedas citado ahí mismo. Si ambas partes están de acuerdo, el juez puede hacer la audiencia de juicio a continuación.",
+        ],
+      },
+      { t: "h2", x: "Qué llevar según tu caso" },
+      {
+        t: "table",
+        head: ["Materia", "Documentos que conviene tener listos"],
+        rows: [
+          ["Pensión de alimentos", "Certificado de nacimiento, gastos del hijo (colegio, salud, arriendo, transporte) y todo lo que muestre los ingresos de ambos padres"],
+          ["Cuidado personal", "Informes del colegio y de salud, y antecedentes de quién se ocupa de la rutina diaria"],
+          ["Relación directa y regular", "Calendario de visitas cumplidas y no cumplidas, mensajes y una propuesta concreta de días y horarios"],
+          ["Divorcio unilateral", "Certificado de matrimonio, de nacimiento de los hijos y antecedentes del cese de la convivencia"],
+        ],
+      },
+      {
+        t: "p",
+        x: "En las causas de [pensión de alimentos](/blog/pension-de-alimentos-chile), el demandado tiene un deber especial. Debe llevar a esta audiencia sus **liquidaciones de sueldo, la declaración de impuesto a la renta del año anterior y las boletas de honorarios del año en curso**. Si no los tiene, debe hacer una **declaración jurada de patrimonio y capacidad económica** (art. 5 de la Ley 14.908). No acompañarlos u ocultar ingresos puede traer sanciones penales.",
+      },
+      {
+        t: "note",
+        x: "Si la materia exige mediación previa, el certificado de mediación debe acompañarse **con la demanda** (art. 57). No lo dejes para la audiencia.",
+      },
+      { t: "h2", x: "Cómo ofrecer bien tu prueba" },
+      {
+        t: "p",
+        x: "En familia hay libertad de prueba: sirve cualquier medio obtenido conforme a la ley (art. 28). La clave es unir cada prueba con un hecho. Antes de la audiencia, haz una lista con tres columnas: qué quiero demostrar, con qué lo demuestro y quién lo tiene.",
+      },
+      {
+        t: "ul",
+        x: [
+          "**Documentos.** Ordénalos por fecha y tema. Si vas a usar chats, revisa antes [cómo presentar WhatsApp como prueba](/blog/whatsapp-como-prueba-juicio-de-familia).",
+          "**Testigos.** Elige personas que hayan visto los hechos, no que los conozcan de oídas. Lleva su nombre completo y su domicilio.",
+          "**Oficios.** Si la información la tiene otro, como un empleador, un banco o un servicio público, pide que el tribunal la solicite (art. 29).",
+          "**Peritos.** Puedes presentar un perito de tu confianza y acompañar los antecedentes que prueben su idoneidad (art. 45). Quien lo presenta paga sus honorarios (art. 47).",
+          "**Declaración de la otra parte.** También se puede pedir (art. 50).",
+        ],
+      },
+      {
+        t: "p",
+        x: "El informe pericial se entrega por escrito **al menos cinco días antes de la audiencia de juicio** (art. 46). Por eso conviene hablar con el perito antes de la preparatoria y no después.",
+      },
+      {
+        t: "p",
+        x: "El juez puede excluir pruebas. Lo hace si son manifiestamente impertinentes, si sobran, si buscan acreditar hechos públicos y notorios, o si se obtuvieron vulnerando garantías fundamentales (art. 31). Diez testigos que dirán lo mismo no ayudan: dos buenos, sí.",
+      },
+      {
+        t: "p",
+        x: "Si quieres entender mejor cómo se prueba en estos juicios, hay [libros de Derecho de Familia sobre alimentos, cuidado personal y prueba pericial](https://www.tiendalibros.cl/collections/derecho-de-familia) en Tienda Libros, una librería jurídica relacionada con este sitio. La mayoría son obras técnicas. Te pueden servir para llegar con mejores preguntas, pero no reemplazan a quien lleva tu causa.",
+      },
+      { t: "h2", x: "Qué pasa si alguien no va" },
+      {
+        t: "p",
+        x: "La audiencia se celebra **con las partes que asistan**. A quien falta le afectan todas las resoluciones que se dicten, sin que tengan que notificárselas de nuevo (art. 59). Si faltas, pierdes la ocasión de ofrecer tu prueba y de objetar la contraria.",
+      },
+      {
+        t: "p",
+        x: "Si no llega **nadie** y el demandante no pide una nueva citación dentro de quinto día, el tribunal declara el abandono del procedimiento y archiva la causa. Hay excepciones para algunas materias, en las que el juez vuelve a citar (art. 21).",
+      },
+      {
+        t: "p",
+        x: "Si tienes un problema real para ir, avisa a tu abogado de inmediato. Hay dos salidas: suspender la audiencia de común acuerdo y con autorización del juez, hasta dos veces (art. 20), o pedir comparecer **por videoconferencia**, a más tardar dos días antes (art. 60 bis). El juez decide si lo autoriza.",
+      },
+      { t: "h2", x: "Lista rápida para el día anterior" },
+      {
+        t: "ul",
+        x: [
+          "Confirma hora, sala y modalidad de la audiencia.",
+          "Ten a mano tu cédula de identidad y tus documentos ordenados.",
+          "Repasa con tu abogado los hechos que quieres probar.",
+          "Define qué acuerdo aceptarías: monto, días de visita, forma de pago. El juez va a proponer uno.",
+          "Prepara un relato corto, con fechas. Evita los ataques personales.",
+        ],
+      },
+      {
+        t: "p",
+        x: "Si no puedes pagar un abogado, la **Corporación de Asistencia Judicial** puede representarte (art. 18). Pide hora apenas recibas la demanda: contestar por escrito tiene plazo.",
+      },
+    ],
+    faq: [
+      {
+        q: "¿Puedo presentar pruebas después de la audiencia preparatoria?",
+        a: "Solo por excepción. El juez puede aceptar una prueba no ofrecida a tiempo si justificas que no sabías de su existencia y la considera esencial para resolver el asunto (art. 63 bis de la Ley 19.968).",
+      },
+      {
+        q: "¿Tengo que ir con abogado a la audiencia preparatoria?",
+        a: "Sí, por regla general. Las partes deben ir personalmente, patrocinadas por un abogado, salvo que el juez las exceptúe por motivos fundados (arts. 18 y 60 de la Ley 19.968). La Corporación de Asistencia Judicial puede representar a quienes no pueden pagar uno.",
+      },
+      {
+        q: "¿Los testigos declaran en la audiencia preparatoria?",
+        a: "Normalmente no. Ese día se ofrecen, y declaran en la audiencia de juicio. Solo por excepción y con motivos justificados el juez recibe prueba en la preparatoria.",
+      },
+      {
+        q: "¿Qué pasa si el demandado no contestó la demanda?",
+        a: "La audiencia se realiza igual, con quienes asistan. La contestación debía presentarse por escrito al menos cinco días antes. El demandante de todas formas debe ofrecer prueba de lo que afirma.",
+      },
+      {
+        q: "¿Se puede terminar el juicio en la audiencia preparatoria?",
+        a: "Sí, si las partes llegan a un acuerdo completo en la conciliación y el juez lo aprueba. Si el acuerdo es parcial, el juicio sigue solo por lo que quedó pendiente.",
+      },
+    ],
+    related: [
+      "whatsapp-como-prueba-juicio-de-familia",
+      "mediacion-familiar-chile",
+      "pension-de-alimentos-chile",
+    ],
+    sources: [
+      { name: "Ley 19.968 que crea los Tribunales de Familia — Ley Chile (BCN)", url: "https://www.bcn.cl/leychile/navegar?idNorma=229557" },
+      { name: "Ley 14.908 sobre abandono de familia y pago de pensiones alimenticias, texto refundido en el DFL 1 de 2000 — Ley Chile (BCN)", url: "https://www.bcn.cl/leychile/navegar?idNorma=172986" },
+    ],
+  },
 ];
 
 export function getPost(slug: string): Post | undefined {
