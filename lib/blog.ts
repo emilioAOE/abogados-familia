@@ -46,7 +46,7 @@ export const posts: Post[] = [
       "Guía completa de la pensión de alimentos en Chile: monto mínimo 2026 ($215.600 por un hijo), máximo legal del 50%, paso a paso para demandar, alimentos provisorios y qué hacer si no pagan.",
     category: "Pensión de alimentos",
     datePublished: "2026-06-10",
-    dateModified: "2026-06-10",
+    dateModified: "2026-12-23",
     readingMinutes: 8,
     keywords: [
       "pensión de alimentos chile",
@@ -157,7 +157,7 @@ export const posts: Post[] = [
     ],
     related: ["registro-nacional-de-deudores", "mediacion-familiar-chile", "cuidado-personal-de-los-hijos"],
     sources: [
-      { name: "Ley 14.908 sobre pago de pensiones alimenticias — Ley Chile (BCN)", url: "https://www.bcn.cl/leychile/navegar?idNorma=27977" },
+      { name: "Ley 14.908 sobre pago de pensiones alimenticias, texto refundido en el DFL 1 de 2000 — Ley Chile (BCN)", url: "https://www.bcn.cl/leychile/navegar?idNorma=172986&idParte=8720734" },
       { name: "Ley Fácil: Pensión alimenticia — Biblioteca del Congreso Nacional", url: "https://www.bcn.cl/portal/leyfacil/recurso/pension-alimenticia-para-menores" },
       { name: "Valor del ingreso mínimo mensual — Dirección del Trabajo", url: "https://www.dt.gob.cl/portal/1626/w3-article-60141.html" },
     ],
@@ -1135,7 +1135,7 @@ export const posts: Post[] = [
       "Cómo pedir la rebaja de la pensión de alimentos en Chile: necesitas acreditar un cambio real de circunstancias (cesantía, nuevas cargas, baja de ingresos). Mediación previa, demanda de rebaja y por qué nunca debes dejar de pagar.",
     category: "Pensión de alimentos",
     datePublished: "2026-06-18",
-    dateModified: "2026-06-18",
+    dateModified: "2026-12-23",
     readingMinutes: 7,
     keywords: [
       "cómo rebajar la pensión de alimentos",
@@ -1233,7 +1233,7 @@ export const posts: Post[] = [
     ],
     related: ["pension-de-alimentos-chile", "que-pasa-si-no-pago-la-pension-de-alimentos", "mediacion-familiar-chile"],
     sources: [
-      { name: "Ley 14.908 sobre pago de pensiones alimenticias — Ley Chile (BCN)", url: "https://www.bcn.cl/leychile/navegar?idNorma=27977" },
+      { name: "Ley 14.908 sobre pago de pensiones alimenticias, texto refundido en el DFL 1 de 2000 — Ley Chile (BCN)", url: "https://www.bcn.cl/leychile/navegar?idNorma=172986&idParte=8720734" },
       { name: "Código Civil (Art. 332, duración de los alimentos) — Ley Chile (BCN)", url: "https://www.bcn.cl/leychile/navegar?idNorma=172986" },
       { name: "Ley Fácil: Pensión alimenticia — Biblioteca del Congreso Nacional", url: "https://www.bcn.cl/portal/leyfacil/recurso/pension-alimenticia-para-menores" },
     ],
@@ -1249,7 +1249,7 @@ export const posts: Post[] = [
       "Consecuencias de no pagar la pensión de alimentos en Chile: liquidación de la deuda, retención de sueldo, arresto nocturno, arraigo, retención de la devolución de impuestos e inscripción en el Registro Nacional de Deudores (Ley 21.389).",
     category: "Pensión de alimentos",
     datePublished: "2026-06-18",
-    dateModified: "2026-06-18",
+    dateModified: "2026-12-23",
     readingMinutes: 8,
     keywords: [
       "qué pasa si no pago la pensión de alimentos",
@@ -1344,7 +1344,7 @@ export const posts: Post[] = [
     ],
     related: ["registro-nacional-de-deudores", "pension-de-alimentos-chile", "como-rebajar-la-pension-de-alimentos"],
     sources: [
-      { name: "Ley 14.908 sobre pago de pensiones alimenticias — Ley Chile (BCN)", url: "https://www.bcn.cl/leychile/navegar?idNorma=27977" },
+      { name: "Ley 14.908 sobre pago de pensiones alimenticias, texto refundido en el DFL 1 de 2000 — Ley Chile (BCN)", url: "https://www.bcn.cl/leychile/navegar?idNorma=172986&idParte=8720734" },
       { name: "Ley 21.389 que crea el Registro Nacional de Deudores — Ley Chile (BCN)", url: "https://www.bcn.cl/leychile/navegar?idNorma=1168463" },
       { name: "Ley Fácil: Registro Nacional de Deudores — BCN", url: "https://www.bcn.cl/portal/leyfacil/recurso/registro-nacional-de-deudores-de-pensiones-de-alimentos" },
     ],
@@ -1360,7 +1360,7 @@ export const posts: Post[] = [
       "¿Hay que pagar pensión de alimentos a un hijo mayor de edad en Chile? Sí: hasta los 21 años, y hasta los 28 si estudia una profesión u oficio. Requisitos, qué se considera estudiar y cuándo cesa la obligación.",
     category: "Pensión de alimentos",
     datePublished: "2026-06-18",
-    dateModified: "2026-06-18",
+    dateModified: "2026-12-23",
     readingMinutes: 7,
     keywords: [
       "pensión de alimentos hijos mayores de edad",
@@ -1454,7 +1454,7 @@ export const posts: Post[] = [
     related: ["pension-de-alimentos-chile", "como-rebajar-la-pension-de-alimentos", "que-pasa-si-no-pago-la-pension-de-alimentos"],
     sources: [
       { name: "Código Civil (Art. 332, duración de los alimentos) — Ley Chile (BCN)", url: "https://www.bcn.cl/leychile/navegar?idNorma=172986" },
-      { name: "Ley 14.908 sobre pago de pensiones alimenticias — Ley Chile (BCN)", url: "https://www.bcn.cl/leychile/navegar?idNorma=27977" },
+      { name: "Ley 14.908 sobre pago de pensiones alimenticias, texto refundido en el DFL 1 de 2000 — Ley Chile (BCN)", url: "https://www.bcn.cl/leychile/navegar?idNorma=172986&idParte=8720734" },
       { name: "Ley Fácil: Pensión alimenticia — Biblioteca del Congreso Nacional", url: "https://www.bcn.cl/portal/leyfacil/recurso/pension-alimenticia-para-menores" },
     ],
   },
@@ -1710,7 +1710,7 @@ export const posts: Post[] = [
       "Cómo funciona la retención judicial de la pensión de alimentos en Chile (Ley 14.908): cuándo es obligatoria, qué debe hacer el empleador, multas si no retiene, qué pasa con el finiquito al despido y cómo pedirla.",
     category: "Pensión de alimentos",
     datePublished: "2026-07-02",
-    dateModified: "2026-07-02",
+    dateModified: "2026-12-23",
     readingMinutes: 7,
     keywords: [
       "retención judicial pensión de alimentos",
@@ -1821,7 +1821,7 @@ export const posts: Post[] = [
     ],
     related: ["pension-de-alimentos-chile", "registro-nacional-de-deudores", "que-pasa-si-no-pago-la-pension-de-alimentos"],
     sources: [
-      { name: "Ley 14.908 sobre pago de pensiones alimenticias — Ley Chile (BCN)", url: "https://www.bcn.cl/leychile/navegar?idNorma=27977" },
+      { name: "Ley 14.908 sobre pago de pensiones alimenticias, texto refundido en el DFL 1 de 2000 — Ley Chile (BCN)", url: "https://www.bcn.cl/leychile/navegar?idNorma=172986&idParte=8720734" },
       { name: "Ley Fácil: Pensión alimenticia — Biblioteca del Congreso Nacional", url: "https://www.bcn.cl/portal/leyfacil/recurso/pension-alimenticia-para-menores" },
       { name: "Ley 21.389 (Registro Nacional de Deudores) — Ley Chile (BCN)", url: "https://www.bcn.cl/leychile/navegar?idNorma=1168463" },
     ],
@@ -1941,7 +1941,7 @@ export const posts: Post[] = [
       "Cómo pedir un aumento de la pensión de alimentos en Chile: qué cambio de circunstancias exige la ley (art. 332 del Código Civil y Ley 14.908), ante qué tribunal se demanda, qué pruebas reunir y desde cuándo rige el nuevo monto.",
     category: "Pensión de alimentos",
     datePublished: "2026-07-16",
-    dateModified: "2026-07-16",
+    dateModified: "2026-12-23",
     readingMinutes: 7,
     keywords: [
       "aumento pensión de alimentos",
@@ -2044,7 +2044,7 @@ export const posts: Post[] = [
     ],
     related: ["pension-de-alimentos-chile", "como-rebajar-la-pension-de-alimentos", "retencion-judicial-pension-alimentos-empleador"],
     sources: [
-      { name: "Ley 14.908 sobre pago de pensiones alimenticias — Ley Chile (BCN)", url: "https://www.bcn.cl/leychile/navegar?idNorma=27977" },
+      { name: "Ley 14.908 sobre pago de pensiones alimenticias, texto refundido en el DFL 1 de 2000 — Ley Chile (BCN)", url: "https://www.bcn.cl/leychile/navegar?idNorma=172986&idParte=8720734" },
       { name: "Código Civil, arts. 323 y 332 (alimentos) — Ley Chile (BCN)", url: "https://www.bcn.cl/leychile/navegar?idNorma=172986" },
       { name: "Ley Fácil: Pensión alimenticia — Biblioteca del Congreso Nacional", url: "https://www.bcn.cl/portal/leyfacil/recurso/pension-alimenticia-para-menores" },
     ],
@@ -2654,303 +2654,6 @@ export const posts: Post[] = [
       { name: "Ley 16.271 de impuesto a las herencias, asignaciones y donaciones — Ley Chile (BCN)", url: "https://www.bcn.cl/leychile/navegar?idLey=16271" },
     ],
   },
-  // ─────────────── COBRO DE DEUDA DE ALIMENTOS CON CUENTAS BANCARIAS Y AFP ───────────────
-  {
-    slug: "cobro-deuda-pension-alimentos-cuentas-bancarias-afp",
-    title:
-      "Cobro de deuda de pensión de alimentos con cuentas bancarias y fondos de la AFP (Ley 21.484)",
-    metaTitle: "Deuda de pensión de alimentos: cobro con cuentas y AFP",
-    description:
-      "Cómo funciona el procedimiento especial de cobro de la Ley 21.484: búsqueda de cuentas bancarias, APV e inversiones del deudor, retención de fondos, pago con la cuenta de la AFP (topes de 50%, 80% y 90%) y plazos que debe cumplir el tribunal.",
-    category: "Pensión de alimentos",
-    datePublished: "2026-12-10",
-    dateModified: "2026-12-10",
-    readingMinutes: 8,
-    keywords: [
-      "cobro deuda pensión de alimentos AFP",
-      "ley 21.484 pago efectivo deudas de alimentos",
-      "retención cuentas bancarias pensión de alimentos",
-      "procedimiento especial de cobro de alimentos",
-      "pagar deuda de alimentos con fondos de pensiones",
-    ],
-    lead:
-      "Desde la **Ley 21.484** (vigente desde mayo de 2023), una deuda de pensión de alimentos ya **liquidada** se puede pagar directamente con el dinero que el deudor tenga en **cuentas bancarias, ahorro previsional voluntario (APV) e inversiones**. El tribunal de familia investiga su patrimonio **bajo reserva** a través de la interconexión con la CMF y el SII, retiene los fondos y ordena transferirlos a la cuenta del alimentario. Si no hay dinero suficiente y se deben **al menos 3 pensiones**, se puede pedir el pago con la **cuenta obligatoria de la AFP**, con topes del **50%, 80% o 90%** según cuán cerca esté el deudor de la edad de jubilación. Contra la resolución que ordena el pago **no procede recurso alguno**.",
-    stats: [
-      { label: "Ley aplicable", value: "Ley 21.484, que agregó los arts. 19 quáter a 19 octies a la Ley 14.908" },
-      { label: "Requisito base", value: "Alimentos decretados por resolución firme y deuda liquidada" },
-      { label: "Fondos que se buscan", value: "Cuentas bancarias, APV e instrumentos financieros o de inversión" },
-      { label: "Pago con la AFP", value: "Al menos 3 pensiones adeudadas, continuas o discontinuas (art. 19 quinquies)" },
-      { label: "Tope sobre la cuenta AFP", value: "50%, 80% o 90% según los años que falten para la edad de jubilación" },
-      { label: "Recursos contra la orden de pago", value: "No procede recurso alguno (art. 19 octies)" },
-    ],
-    blocks: [
-      { t: "h2", x: "Qué cambió con la Ley 21.484" },
-      {
-        t: "p",
-        x: "Durante años, cobrar una pensión impaga dependía casi por completo de que el deudor tuviera un **empleador** a quien ordenarle la retención o de que el arresto nocturno lo presionara a pagar. Quien trabajaba de forma independiente o mantenía sus ahorros en el banco podía acumular deuda sin que esos fondos se tocaran. La **Ley 21.484 sobre responsabilidad parental y pago efectivo de deudas de pensiones de alimentos**, publicada el 7 de septiembre de 2022, cambió ese escenario: modificó la **Ley 14.908** para que el tribunal salga a **buscar el dinero del deudor** y pague la deuda con él, sin esperar que este colabore.",
-      },
-      {
-        t: "p",
-        x: "Este procedimiento complementa — no reemplaza — los apremios que ya existían. La [retención judicial por el empleador](/blog/retencion-judicial-pension-alimentos-empleador), el arresto nocturno, el arraigo y la inscripción en el [Registro Nacional de Deudores](/blog/registro-nacional-de-deudores) siguen vigentes y pueden usarse en paralelo. Lo nuevo es que el **patrimonio financiero** del alimentante dejó de estar fuera del alcance de la causa de alimentos.",
-      },
-      { t: "h2", x: "Requisitos para iniciar el procedimiento especial de cobro" },
-      {
-        t: "ul",
-        x: [
-          "**Pensión decretada por resolución que cause ejecutoria**: una sentencia firme o un acuerdo aprobado por el tribunal, a favor del cónyuge, de los descendientes o de los ascendientes (números 1, 2 y 3 del art. 321 del Código Civil).",
-          "**Deuda liquidada**: el tribunal debe haber practicado la liquidación de las pensiones impagas en la misma causa. Sin liquidación no hay un monto cierto que cobrar; por eso, el primer paso siempre es pedirla.",
-          "**Fondos no conocidos**: el art. 16 N° 3 de la Ley 14.908 obliga al juez a ordenar la retención de los fondos del deudor en cuentas e instrumentos financieros, resolviendo en **cinco días hábiles**. Si no se sabe dónde están esos fondos, se aplica el procedimiento especial de los arts. 19 quáter y siguientes.",
-        ],
-      },
-      {
-        t: "note",
-        x: "Para contar las mensualidades que habilitan el procedimiento, la ley solo considera las devengadas e impagas **después de su entrada en vigencia**. Pero las pensiones adeudadas antes **sí se suman** al cálculo del total de la deuda que se cobra (artículo segundo transitorio de la Ley 21.484).",
-      },
-      { t: "h2", x: "Paso a paso: cómo el tribunal busca y cobra los fondos" },
-      {
-        t: "ol",
-        x: [
-          "**Investigación del patrimonio bajo reserva**: el tribunal revisa, dentro de **tres días hábiles**, los sistemas de interconexión que mantiene con la Comisión para el Mercado Financiero (CMF), el Servicio de Impuestos Internos y otros servicios del Estado, buscando cuentas bancarias, cuentas de ahorro previsional voluntario e instrumentos financieros o de inversión a nombre del deudor.",
-          "**Oficio a los bancos e instituciones**: si encuentra fondos, en un plazo de **cinco días hábiles** desde el inicio de la investigación ordena oficiar a esas entidades, que tienen **diez días hábiles** para informar saldos y movimientos.",
-          "**Retención cautelar**: la misma resolución decreta la retención de los fondos hasta el monto total de la deuda exigible. Se notifica **primero al banco y después al deudor**, precisamente para que no alcance a retirar el dinero.",
-          "**Orden de pago**: recibida la información, el tribunal tiene **tres días hábiles** para dictar la resolución que individualiza las cuentas, el monto y el porcentaje que se paga con cada una, y la cuenta bancaria del alimentario donde se deposita.",
-          "**Transferencia**: notificada la orden, la institución tiene **quince días hábiles** para transferir. Si no lo hace, queda expuesta a las sanciones del art. 18 de la Ley 14.908.",
-        ],
-      },
-      {
-        t: "p",
-        x: "Si la retención alcanza una suma mayor que la deuda, el deudor puede pedir la liberación del exceso una vez pagada íntegramente. Para decidir qué fondos se mantienen retenidos, la ley prefiere primero el dinero en cuentas bancarias y APV, y luego los instrumentos cuya liquidación sea más sencilla.",
-      },
-      { t: "h2", x: "Pago con los fondos de la AFP: cuándo procede y con qué límites" },
-      {
-        t: "p",
-        x: "El art. 19 quinquies regula una vía **extraordinaria**. Si se adeudan **al menos tres pensiones, continuas o discontinuas**, y el deudor no tiene fondos en el banco o los que tiene no alcanzan, la parte alimentaria puede pedir al tribunal que consulte, por interconexión con la AFP, el saldo de la **cuenta de capitalización individual de cotizaciones obligatorias** del deudor. La AFP queda notificada de la **prohibición de que el deudor se cambie de administradora**, y el tribunal debe obtener la información y dictar la orden de pago dentro de **tres días hábiles** desde la solicitud.",
-      },
-      {
-        t: "table",
-        head: ["Años que le faltan al deudor para la edad de jubilación", "Máximo que puede pagarse con su cuenta obligatoria"],
-        rows: [
-          ["15 años o menos", "50% de los fondos acumulados"],
-          ["Más de 15 y menos de 30 años", "80% de los fondos acumulados"],
-          ["Más de 30 años", "90% de los fondos acumulados"],
-        ],
-      },
-      {
-        t: "ul",
-        x: [
-          "La AFP liquida las cuotas necesarias al **valor cuota del día en que es notificada** y paga en la cuenta indicada por el tribunal dentro de **cinco días hábiles**; si no cumple, responde **solidariamente** de la deuda dentro de esos topes.",
-          "Lo pagado **no constituye renta ni remuneración** para ningún efecto legal y la AFP no puede cobrar comisiones ni descuentos sobre ese monto.",
-          "**Excepción**: si el deudor ya recibe una pensión de **vejez o invalidez** del sistema del DL 3.500, la deuda no puede pagarse con su cuenta de capitalización individual.",
-        ],
-      },
-      { t: "h2", x: "Si el deudor tiene más de un hijo con pensión impaga" },
-      {
-        t: "p",
-        x: "Al iniciar la búsqueda, el tribunal revisa si el mismo alimentante debe pensiones a otras personas. Si es así, todas las deudas se conocen en **un solo proceso** ante el tribunal de la causa vigente más antigua, que **prorratea** los fondos encontrados entre los distintos alimentarios. Los que no pidieron el procedimiento también reciben su parte si tienen al menos **una mensualidad adeudada**. Con fondos bancarios, el pago íntegro no puede exceder de **veinticinco días hábiles** desde el inicio de la investigación.",
-      },
-      { t: "h2", x: "Otros efectos de la Ley 21.484 que conviene conocer" },
-      {
-        t: "ul",
-        x: [
-          "**Rebaja o cese bloqueados**: el tribunal debe declarar **inadmisible** la demanda de rebaja o cese de la pensión si el deudor tiene inscripción vigente en el Registro Nacional de Deudores, salvo antecedentes calificados. Quien piense [rebajar la pensión](/blog/como-rebajar-la-pension-de-alimentos) debe hacerlo antes de acumular deuda.",
-          "**Garantías de cumplimiento**: en el inciso primero del art. 10 de la Ley 14.908, que trata de las garantías que el juez puede exigir al deudor para asegurar el pago, la expresión «podrá también» fue reemplazada por «deberá».",
-          "**Registro de Prófugos**: el deudor declarado rebelde con orden de arresto vigente se incorpora al Registro Nacional de Prófugos de la Justicia (Ley 20.593).",
-          "**Sin derecho a pedir alimentos al hijo**: el padre o la madre que no haya pagado una pensión judicialmente decretada no puede, a su vez, demandar alimentos a ese hijo (art. 324 del Código Civil).",
-          "**Candidaturas**: no pueden ser candidatos a gobernador regional, consejero regional, alcalde o concejal quienes tengan inscripción vigente en el Registro de Deudores.",
-        ],
-      },
-      { t: "h2", x: "Qué hacer si te deben la pensión" },
-      {
-        t: "p",
-        x: "El orden práctico es: pedir la **liquidación** de la deuda en la causa, solicitar que se apliquen el art. 16 N° 3 y el procedimiento de los arts. 19 quáter y siguientes, y — si el banco no alcanza y ya hay tres pensiones impagas — pedir expresamente el pago con la cuenta de la AFP, que no se activa sola sino **a solicitud de la parte alimentaria**. Mantén a mano el RIT de la causa y una cuenta bancaria a tu nombre o del hijo para recibir los pagos. Si estás en la etapa anterior, sin saber todavía por dónde partir, esta guía sobre [qué hacer cuando no te pagan la pensión de alimentos](https://cuncun.cl/guias/no-pagan-la-pension-de-alimentos-que-hacer) ordena los primeros pasos, y la de [qué pasa si no se paga la pensión](/blog/que-pasa-si-no-pago-la-pension-de-alimentos) resume el resto de los apremios disponibles.",
-      },
-      {
-        t: "p",
-        x: "Si eres el **deudor**, conviene saber que la búsqueda de fondos es reservada y que la retención se notifica primero al banco: no hay forma práctica de anticiparse retirando el dinero. Lo razonable es regularizar con un **acuerdo de pago serio y suficiente** aprobado por el tribunal, o pedir la rebaja de la pensión **antes** de quedar inscrito en el Registro, cuando todavía es admisible.",
-      },
-    ],
-    faq: [
-      {
-        q: "¿Me pueden sacar plata del banco por deuda de pensión de alimentos?",
-        a: "Sí. Con la deuda liquidada, el tribunal investiga bajo reserva las cuentas bancarias, el APV y las inversiones del deudor, retiene los fondos hasta el monto de la deuda y ordena transferirlos a la cuenta del alimentario (arts. 16 N° 3 y 19 quáter de la Ley 14.908, introducidos por la Ley 21.484).",
-      },
-      {
-        q: "¿Se puede pagar la deuda de alimentos con los fondos de la AFP?",
-        a: "Sí, de forma extraordinaria: si se deben al menos tres pensiones y los fondos bancarios no existen o no alcanzan, la parte alimentaria puede pedir el pago con la cuenta obligatoria de la AFP del deudor, con un tope de 50%, 80% o 90% del saldo según cuántos años le falten para la edad de jubilación.",
-      },
-      {
-        q: "¿Qué pasa si el deudor ya está pensionado?",
-        a: "Si recibe una pensión de vejez o invalidez del sistema de AFP, la deuda no puede pagarse con su cuenta de capitalización individual. Sí pueden usarse otros fondos y los demás apremios de la Ley 14.908.",
-      },
-      {
-        q: "¿El deudor puede apelar la orden de pago?",
-        a: "No. El art. 19 octies de la Ley 14.908 establece que contra las resoluciones que ordenan el pago en este procedimiento no procede recurso alguno. Las objeciones deben hacerse antes, al discutir la liquidación de la deuda.",
-      },
-      {
-        q: "¿El deudor se entera de que le están buscando las cuentas?",
-        a: "La investigación del patrimonio es reservada, y la retención se notifica primero al banco o institución y solo después al deudor, para evitar que retire los fondos.",
-      },
-      {
-        q: "¿Sirven las deudas anteriores a mayo de 2023?",
-        a: "Para contar las mensualidades que habilitan el procedimiento se consideran solo las posteriores a la vigencia de la Ley 21.484, pero las pensiones adeudadas antes sí se incluyen en el monto total que se cobra.",
-      },
-    ],
-    related: [
-      "que-pasa-si-no-pago-la-pension-de-alimentos",
-      "registro-nacional-de-deudores",
-      "retencion-judicial-pension-alimentos-empleador",
-    ],
-    sources: [
-      { name: "Ley 21.484 sobre responsabilidad parental y pago efectivo de deudas de pensiones de alimentos — Ley Chile (BCN)", url: "https://www.bcn.cl/leychile/navegar?idNorma=1181003" },
-      { name: "Ley 14.908 sobre abandono de familia y pago de pensiones alimenticias — Ley Chile (BCN)", url: "https://www.bcn.cl/leychile/navegar?idNorma=27977" },
-      { name: "Ley 21.389 que crea el Registro Nacional de Deudores de Pensiones de Alimentos — Ley Chile (BCN)", url: "https://www.bcn.cl/leychile/navegar?idNorma=1168463" },
-      { name: "Decreto Ley 3.500 de 1980, sistema de pensiones — Ley Chile (BCN)", url: "https://www.bcn.cl/leychile/navegar?idNorma=7147" },
-    ],
-  },
-  // ─────────────── WHATSAPP COMO PRUEBA EN JUICIOS DE FAMILIA ───────────────
-  {
-    slug: "whatsapp-como-prueba-juicio-de-familia",
-    title:
-      "WhatsApp como prueba en un juicio de familia: pensión de alimentos, cuidado personal y visitas",
-    metaTitle: "WhatsApp como prueba en un juicio de familia en Chile",
-    description:
-      "Cómo usar los chats de WhatsApp como antecedente en un juicio de pensión de alimentos, cuidado personal o relación directa y regular: qué aportan, cómo guardarlos completos, cómo se ofrecen en la audiencia y cuáles son sus límites.",
-    category: "Relación directa y regular",
-    datePublished: "2026-12-17",
-    dateModified: "2026-12-17",
-    readingMinutes: 8,
-    keywords: [
-      "whatsapp como prueba juicio de familia",
-      "chats de whatsapp prueba pensión de alimentos",
-      "pantallazos whatsapp tribunal de familia",
-      "prueba cuidado personal whatsapp",
-      "incumplimiento régimen de visitas prueba whatsapp",
-    ],
-    lead:
-      "Sí: los chats de WhatsApp **pueden presentarse como prueba** en un juicio de familia. La **Ley 19.968** permite probar los hechos pertinentes **por cualquier medio producido conforme a la ley** (art. 28) y el juez los valora según la **sana crítica** (art. 32). Sirven, por ejemplo, para mostrar gastos del hijo que el otro progenitor reconoce, visitas canceladas a última hora o acuerdos informales de pago. Pero un pantallazo aislado pesa poco: conviene guardar la **conversación completa**, con fechas y contexto, y entender que ningún respaldo técnico reemplaza la evaluación que hace el tribunal. Además, el chat debe ser **propio** u obtenido lícitamente: el juez excluye la prueba obtenida con infracción de garantías fundamentales (art. 31).",
-    stats: [
-      { label: "Libertad de prueba", value: "Cualquier medio producido conforme a la ley (art. 28, Ley 19.968)" },
-      { label: "Cómo se valora", value: "Sana crítica: lógica, máximas de experiencia y conocimientos científicamente afianzados (art. 32)" },
-      { label: "Exclusión de prueba", value: "Impertinente, sobreabundante o con infracción de garantías fundamentales (art. 31)" },
-      { label: "Cuándo se ofrece", value: "En la audiencia preparatoria, para rendirse en la audiencia de juicio" },
-      { label: "Límite constitucional", value: "Inviolabilidad de las comunicaciones privadas (art. 19 N° 5 de la Constitución)" },
-    ],
-    blocks: [
-      { t: "h2", x: "¿Sirven los chats de WhatsApp en un tribunal de familia?" },
-      {
-        t: "p",
-        x: "En la mayoría de los conflictos familiares, la comunicación entre los padres ocurre por WhatsApp: se coordinan las visitas, se piden plata para el colegio, se discuten los horarios y, muchas veces, se reconocen cosas que después se niegan en tribunales. Por eso no es raro que, al preparar una demanda de alimentos o de cuidado personal, la primera pregunta sea si esos mensajes «sirven».",
-      },
-      {
-        t: "p",
-        x: "La respuesta corta es que sí. Los procedimientos ante los juzgados de familia se rigen por la **libertad de prueba**: el art. 28 de la Ley 19.968 permite acreditar los hechos pertinentes por cualquier medio producido conforme a la ley. Un chat es, jurídicamente, un **documento electrónico**, y puede incorporarse como tal. Pero que sea admisible no significa que sea suficiente: el juez lo pondera junto con el resto de la prueba, sin una regla que le asigne un valor fijo.",
-      },
-      { t: "h2", x: "Qué pueden probar los chats según el tipo de juicio" },
-      {
-        t: "table",
-        head: ["Juicio", "Qué pueden ayudar a acreditar", "Ejemplo de mensaje útil"],
-        rows: [
-          ["Pensión de alimentos", "Gastos del hijo, aportes o falta de aportes, capacidad económica del alimentante", "«Te transfiero la mitad del colegio a fin de mes» o fotos de compras que el otro reconoce"],
-          ["Aumento o rebaja de la pensión", "Cambio en las necesidades del hijo o en los ingresos del alimentante", "Avisos de un nuevo trabajo, de un despido o de un tratamiento médico"],
-          ["Cuidado personal", "Quién se ocupa del día a día: salud, colegio, rutinas", "Coordinaciones con el colegio, controles médicos, retiros del jardín"],
-          ["Relación directa y regular", "Cumplimiento o incumplimiento del régimen, obstaculización", "Visitas canceladas a última hora, negativas a entregar al niño, reprogramaciones"],
-        ],
-      },
-      {
-        t: "p",
-        x: "En una [demanda de pensión de alimentos](/blog/pension-de-alimentos-chile), por ejemplo, la prueba central sigue siendo documental y objetiva: liquidaciones de sueldo, boletas, matrícula del colegio, cartolas. Los chats **complementan** esa prueba, mostrando por ejemplo que el otro progenitor sabía de un gasto y se comprometió a cubrirlo. En materia de [relación directa y regular](/blog/relacion-directa-y-regular-visitas), en cambio, los mensajes suelen ser la forma más directa de mostrar un patrón: diez cancelaciones en tres meses dicen más que cualquier declaración.",
-      },
-      { t: "h2", x: "Por qué un pantallazo aislado pesa poco" },
-      {
-        t: "p",
-        x: "El error más común es llegar a la audiencia con tres capturas recortadas. Una captura muestra solo una parte de la conversación, puede omitir lo que se dijo antes o después y es fácil de editar. Si la otra parte la **impugna** — diciendo que está sacada de contexto, que falta un mensaje o que nunca la escribió — el tribunal tendrá que decidir con muy poco respaldo. Por eso conviene que el chat llegue al juicio de forma que sea difícil discutir **qué se dijo y cuándo**.",
-      },
-      { t: "h2", x: "Cómo guardar los chats para que sirvan en el juicio" },
-      {
-        t: "ol",
-        x: [
-          "**Exporta la conversación completa**: WhatsApp permite exportar un chat como archivo de texto, con o sin archivos multimedia. Hazlo desde tu propio teléfono y guarda el archivo tal como se generó, sin abrirlo ni editarlo.",
-          "**Conserva el teléfono y no borres nada**: el equipo original puede ser necesario si se pide una pericia o una exhibición en la audiencia. No elimines mensajes «incómodos»: borrar selectivamente resta credibilidad.",
-          "**Haz capturas con fecha visible**, que muestren el nombre o número del contacto y la secuencia completa, no solo el mensaje que te favorece.",
-          "**Respalda la fecha y la integridad**: una opción es **certificar la conversación completa con fecha** ante un tercero que genere una huella digital del archivo y un sello de tiempo, de modo que después pueda verificarse que el chat no fue alterado desde ese momento.",
-          "**Ordena la prueba**: arma una cronología con los mensajes relevantes y su fecha. Al tribunal le sirve más un resumen claro con respaldo que cientos de páginas impresas sin orden.",
-        ],
-      },
-      {
-        t: "p",
-        x: "Si vas a respaldar la exportación, puedes [certificar la conversación completa con fecha](https://tintatech.com/es/herramientas/certificar-whatsapp) antes de presentar la demanda o la contestación. Ten claro qué acredita ese tipo de certificado: que el archivo **no ha cambiado** desde que se certificó (integridad) y **desde cuándo existe** (fecha). **No acredita la autoría**, es decir, no prueba por sí solo quién escribió cada mensaje ni que el número correspondiera a la otra parte; tampoco reemplaza a un notario ni a un perito. Y, como cualquier otra prueba, **es el tribunal de familia el que decide** si la admite y cuánto valor le da.",
-      },
-      {
-        t: "note",
-        x: "Si la otra parte niega haber escrito los mensajes, pueden ser útiles otros antecedentes que conecten el número con esa persona: que lo haya usado en el mismo juicio, en la mediación o con el colegio; testigos que reciban mensajes de ese número; o, en casos discutidos, una pericia informática al teléfono.",
-      },
-      { t: "h2", x: "Cómo se presentan los chats en el juicio" },
-      {
-        t: "p",
-        x: "En el procedimiento ordinario de familia, la prueba se **ofrece en la audiencia preparatoria** y se **rinde en la audiencia de juicio**. Por eso es importante tener la prueba ordenada antes de esa primera audiencia: lo que no se ofrece a tiempo, en principio, no podrá presentarse después. Normalmente los chats se acompañan como prueba documental — impresiones, archivo exportado, certificado si lo hay — y en la audiencia de juicio pueden exhibirse o leerse en sus partes pertinentes. Si se anticipa que la otra parte impugnará su autenticidad, puede ofrecerse además una pericia.",
-      },
-      {
-        t: "p",
-        x: "Antes del juicio, en las materias de alimentos y relación directa y regular hay que pasar por la [mediación familiar obligatoria](/blog/mediacion-familiar-chile). Lo que se dice en la mediación es confidencial, pero los mensajes que ya intercambiaron los padres fuera de ella siguen siendo prueba disponible.",
-      },
-      { t: "h2", x: "Límites: lo que no debes hacer con los chats" },
-      {
-        t: "ul",
-        x: [
-          "**No revises ni copies el teléfono ajeno**: la Constitución protege la inviolabilidad de las comunicaciones privadas (art. 19 N° 5). Mensajes obtenidos entrando sin permiso al celular o la cuenta del otro progenitor pueden ser excluidos (art. 31 de la Ley 19.968) y exponerte a otras consecuencias.",
-          "**No uses el celular del hijo para espiar**: además del problema de licitud, el juez considera el **interés superior del niño**, y exponerlo al conflicto suele jugar en contra.",
-          "**No edites ni recortes con intención**: si se descubre una captura manipulada, se pierde credibilidad en todo el juicio.",
-          "**No conviertas el chat en un campo de batalla**: escribir pensando en «generar prueba», con provocaciones o mensajes agresivos, puede terminar mostrando lo contrario de lo que buscabas. Los jueces leen el tono de ambas partes.",
-          "**Cuida a los terceros**: si el chat incluye datos de otras personas (parejas nuevas, familiares), aporta solo lo pertinente.",
-        ],
-      },
-      { t: "h2", x: "Consejos prácticos según tu situación" },
-      {
-        t: "p",
-        x: "Si estás **demandando alimentos**, usa los chats para mostrar gastos reconocidos, promesas de pago incumplidas y señales de la capacidad económica del otro (un viaje, un auto nuevo), pero acompáñalos siempre con documentos. Si eres el **alimentante** y pagas en efectivo o por transferencia sin un acuerdo aprobado, los mensajes en que la otra parte reconoce los pagos pueden ser relevantes, aunque lo más seguro es pagar por la vía que el tribunal fije.",
-      },
-      {
-        t: "p",
-        x: "En juicios de [cuidado personal](/blog/cuidado-personal-de-los-hijos), lo que más pesa es quién ha estado presente en la vida diaria del niño. Los chats con el otro progenitor, con el colegio o con el pediatra pueden mostrar esa dedicación, pero el tribunal también considerará informes del consejo técnico, la opinión del niño según su edad y madurez, y otros antecedentes. En **relación directa y regular**, guarda los mensajes con cancelaciones, atrasos y negativas a entregar al niño, y anota la fecha de cada episodio: un registro ordenado facilita pedir el cumplimiento o la modificación del régimen.",
-      },
-    ],
-    faq: [
-      {
-        q: "¿Los pantallazos de WhatsApp sirven como prueba en un juicio de pensión de alimentos?",
-        a: "Sí, pueden presentarse como prueba documental, porque en los juicios de familia rige la libertad de prueba (art. 28 de la Ley 19.968). Pero un pantallazo aislado pesa poco: conviene exportar la conversación completa, conservar el teléfono y acompañarla con documentos como boletas, matrículas o liquidaciones de sueldo.",
-      },
-      {
-        q: "¿Qué pasa si la otra parte dice que los mensajes son falsos?",
-        a: "El juez valora la prueba según la sana crítica. Ayuda haber guardado la conversación completa, contar con un respaldo de integridad y fecha, y tener antecedentes que vinculen el número con esa persona. En casos discutidos puede ofrecerse una pericia informática.",
-      },
-      {
-        q: "¿Un certificado del chat prueba quién lo escribió?",
-        a: "No. Un certificado de este tipo acredita la integridad del archivo (que no cambió) y su fecha, mediante una huella digital y un sello de tiempo de un tercero. No acredita la autoría ni reemplaza a un notario o perito, y la admisibilidad y el valor de la prueba los decide el tribunal de familia.",
-      },
-      {
-        q: "¿Puedo presentar mensajes que saqué del celular de mi ex?",
-        a: "Es riesgoso. La Constitución protege la inviolabilidad de las comunicaciones privadas, y el juez de familia debe excluir la prueba obtenida con infracción de garantías fundamentales (art. 31 de la Ley 19.968). Usa solo conversaciones en las que tú participaste.",
-      },
-      {
-        q: "¿Cuándo tengo que presentar los chats?",
-        a: "En el procedimiento ordinario, la prueba se ofrece en la audiencia preparatoria y se rinde en la audiencia de juicio. Conviene tenerla ordenada desde antes de la primera audiencia.",
-      },
-      {
-        q: "¿Sirven los chats para probar que no se cumplen las visitas?",
-        a: "Sí. Los mensajes con cancelaciones, atrasos o negativas a entregar al niño ayudan a mostrar un patrón de incumplimiento u obstaculización del régimen de relación directa y regular, especialmente si se acompañan de un registro con fechas.",
-      },
-    ],
-    related: [
-      "relacion-directa-y-regular-visitas",
-      "cuidado-personal-de-los-hijos",
-      "pension-de-alimentos-chile",
-    ],
-    sources: [
-      { name: "Ley 19.968 que crea los Tribunales de Familia — Ley Chile (BCN)", url: "https://www.bcn.cl/leychile/navegar?idLey=19968" },
-      { name: "Ley 14.908 sobre abandono de familia y pago de pensiones alimenticias — Ley Chile (BCN)", url: "https://www.bcn.cl/leychile/navegar?idNorma=27977" },
-      { name: "Código Civil (cuidado personal y relación directa y regular) — Ley Chile (BCN)", url: "https://www.bcn.cl/leychile/navegar?idNorma=172986" },
-    ],
-  },
   // ─────────────── AUDIENCIA PREPARATORIA: CÓMO PREPARARTE ───────────────
   {
     slug: "audiencia-preparatoria-juicio-de-familia-como-prepararte",
@@ -2960,7 +2663,7 @@ export const posts: Post[] = [
     description:
       "Qué pasa en la audiencia preparatoria de un juicio de familia en Chile, qué decide el juez, qué documentos llevar, cómo se ofrecen testigos y peritos, y qué ocurre si una de las partes no asiste.",
     category: "Juicio de familia",
-    datePublished: "2026-12-23",
+    datePublished: "2026-12-04",
     dateModified: "2026-12-23",
     readingMinutes: 6,
     keywords: [
@@ -3110,7 +2813,304 @@ export const posts: Post[] = [
     ],
     sources: [
       { name: "Ley 19.968 que crea los Tribunales de Familia — Ley Chile (BCN)", url: "https://www.bcn.cl/leychile/navegar?idNorma=229557" },
-      { name: "Ley 14.908 sobre abandono de familia y pago de pensiones alimenticias, texto refundido en el DFL 1 de 2000 — Ley Chile (BCN)", url: "https://www.bcn.cl/leychile/navegar?idNorma=172986" },
+      { name: "Ley 14.908 sobre abandono de familia y pago de pensiones alimenticias, texto refundido en el DFL 1 de 2000 — Ley Chile (BCN)", url: "https://www.bcn.cl/leychile/navegar?idNorma=172986&idParte=8720734" },
+    ],
+  },
+  // ─────────────── COBRO DE DEUDA DE ALIMENTOS CON CUENTAS BANCARIAS Y AFP ───────────────
+  {
+    slug: "cobro-deuda-pension-alimentos-cuentas-bancarias-afp",
+    title:
+      "Cobro de deuda de pensión de alimentos con cuentas bancarias y fondos de la AFP (Ley 21.484)",
+    metaTitle: "Deuda de pensión de alimentos: cobro con cuentas y AFP",
+    description:
+      "Cómo funciona el procedimiento especial de cobro de la Ley 21.484: búsqueda de cuentas bancarias, APV e inversiones del deudor, retención de fondos, pago con la cuenta de la AFP (topes de 50%, 80% y 90%) y plazos que debe cumplir el tribunal.",
+    category: "Pensión de alimentos",
+    datePublished: "2026-12-10",
+    dateModified: "2026-12-23",
+    readingMinutes: 8,
+    keywords: [
+      "cobro deuda pensión de alimentos AFP",
+      "ley 21.484 pago efectivo deudas de alimentos",
+      "retención cuentas bancarias pensión de alimentos",
+      "procedimiento especial de cobro de alimentos",
+      "pagar deuda de alimentos con fondos de pensiones",
+    ],
+    lead:
+      "Desde la **Ley 21.484** (vigente desde mayo de 2023), una deuda de pensión de alimentos ya **liquidada** se puede pagar directamente con el dinero que el deudor tenga en **cuentas bancarias, ahorro previsional voluntario (APV) e inversiones**. El tribunal de familia investiga su patrimonio **bajo reserva** a través de la interconexión con la CMF y el SII, retiene los fondos y ordena transferirlos a la cuenta del alimentario. Si no hay dinero suficiente y se deben **al menos 3 pensiones**, se puede pedir el pago con la **cuenta obligatoria de la AFP**, con topes del **50%, 80% o 90%** según cuán cerca esté el deudor de la edad de jubilación. Contra la resolución que ordena el pago **no procede recurso alguno**.",
+    stats: [
+      { label: "Ley aplicable", value: "Ley 21.484, que agregó los arts. 19 quáter a 19 octies a la Ley 14.908" },
+      { label: "Requisito base", value: "Alimentos decretados por resolución firme y deuda liquidada" },
+      { label: "Fondos que se buscan", value: "Cuentas bancarias, APV e instrumentos financieros o de inversión" },
+      { label: "Pago con la AFP", value: "Al menos 3 pensiones adeudadas, continuas o discontinuas (art. 19 quinquies)" },
+      { label: "Tope sobre la cuenta AFP", value: "50%, 80% o 90% según los años que falten para la edad de jubilación" },
+      { label: "Recursos contra la orden de pago", value: "No procede recurso alguno (art. 19 octies)" },
+    ],
+    blocks: [
+      { t: "h2", x: "Qué cambió con la Ley 21.484" },
+      {
+        t: "p",
+        x: "Durante años, cobrar una pensión impaga dependía casi por completo de que el deudor tuviera un **empleador** a quien ordenarle la retención o de que el arresto nocturno lo presionara a pagar. Quien trabajaba de forma independiente o mantenía sus ahorros en el banco podía acumular deuda sin que esos fondos se tocaran. La **Ley 21.484 sobre responsabilidad parental y pago efectivo de deudas de pensiones de alimentos**, publicada el 7 de septiembre de 2022, cambió ese escenario: modificó la **Ley 14.908** para que el tribunal salga a **buscar el dinero del deudor** y pague la deuda con él, sin esperar que este colabore.",
+      },
+      {
+        t: "p",
+        x: "Este procedimiento complementa — no reemplaza — los apremios que ya existían. La [retención judicial por el empleador](/blog/retencion-judicial-pension-alimentos-empleador), el arresto nocturno, el arraigo y la inscripción en el [Registro Nacional de Deudores](/blog/registro-nacional-de-deudores) siguen vigentes y pueden usarse en paralelo. Lo nuevo es que el **patrimonio financiero** del alimentante dejó de estar fuera del alcance de la causa de alimentos.",
+      },
+      { t: "h2", x: "Requisitos para iniciar el procedimiento especial de cobro" },
+      {
+        t: "ul",
+        x: [
+          "**Pensión decretada por resolución que cause ejecutoria**: una sentencia firme o un acuerdo aprobado por el tribunal, a favor del cónyuge, de los descendientes o de los ascendientes (números 1, 2 y 3 del art. 321 del Código Civil).",
+          "**Deuda liquidada**: el tribunal debe haber practicado la liquidación de las pensiones impagas en la misma causa. Sin liquidación no hay un monto cierto que cobrar; por eso, el primer paso siempre es pedirla.",
+          "**Fondos no conocidos**: el art. 16 N° 3 de la Ley 14.908 obliga al juez a ordenar la retención de los fondos del deudor en cuentas e instrumentos financieros, resolviendo en **cinco días hábiles**. Si no se sabe dónde están esos fondos, se aplica el procedimiento especial de los arts. 19 quáter y siguientes.",
+        ],
+      },
+      {
+        t: "note",
+        x: "Para contar las mensualidades que habilitan el procedimiento, la ley solo considera las devengadas e impagas **después de su entrada en vigencia**. Pero las pensiones adeudadas antes **sí se suman** al cálculo del total de la deuda que se cobra (artículo segundo transitorio de la Ley 21.484).",
+      },
+      { t: "h2", x: "Paso a paso: cómo el tribunal busca y cobra los fondos" },
+      {
+        t: "ol",
+        x: [
+          "**Investigación del patrimonio bajo reserva**: el tribunal revisa, dentro de **tres días hábiles**, los sistemas de interconexión que mantiene con la Comisión para el Mercado Financiero (CMF), el Servicio de Impuestos Internos y otros servicios del Estado, buscando cuentas bancarias, cuentas de ahorro previsional voluntario e instrumentos financieros o de inversión a nombre del deudor.",
+          "**Oficio a los bancos e instituciones**: si encuentra fondos, en un plazo de **cinco días hábiles** desde el inicio de la investigación ordena oficiar a esas entidades, que tienen **diez días hábiles** para informar saldos y movimientos.",
+          "**Retención cautelar**: la misma resolución decreta la retención de los fondos hasta el monto total de la deuda exigible. Se notifica **primero al banco y después al deudor**, precisamente para que no alcance a retirar el dinero.",
+          "**Orden de pago**: recibida la información, el tribunal tiene **tres días hábiles** para dictar la resolución que individualiza las cuentas, el monto y el porcentaje que se paga con cada una, y la cuenta bancaria del alimentario donde se deposita.",
+          "**Transferencia**: notificada la orden, la institución tiene **quince días hábiles** para transferir. Si no lo hace, queda expuesta a las sanciones del art. 18 de la Ley 14.908.",
+        ],
+      },
+      {
+        t: "p",
+        x: "Si la retención alcanza una suma mayor que la deuda, el deudor puede pedir la liberación del exceso una vez pagada íntegramente. Para decidir qué fondos se mantienen retenidos, la ley prefiere primero el dinero en cuentas bancarias y APV, y luego los instrumentos cuya liquidación sea más sencilla.",
+      },
+      { t: "h2", x: "Pago con los fondos de la AFP: cuándo procede y con qué límites" },
+      {
+        t: "p",
+        x: "El art. 19 quinquies regula una vía **extraordinaria**. Si se adeudan **al menos tres pensiones, continuas o discontinuas**, y el deudor no tiene fondos en el banco o los que tiene no alcanzan, la parte alimentaria puede pedir al tribunal que consulte, por interconexión con la AFP, el saldo de la **cuenta de capitalización individual de cotizaciones obligatorias** del deudor. La AFP queda notificada de la **prohibición de que el deudor se cambie de administradora**, y el tribunal debe obtener la información y dictar la orden de pago dentro de **tres días hábiles** desde la solicitud.",
+      },
+      {
+        t: "table",
+        head: ["Años que le faltan al deudor para la edad de jubilación", "Máximo que puede pagarse con su cuenta obligatoria"],
+        rows: [
+          ["15 años o menos", "50% de los fondos acumulados"],
+          ["Más de 15 y menos de 30 años", "80% de los fondos acumulados"],
+          ["Más de 30 años", "90% de los fondos acumulados"],
+        ],
+      },
+      {
+        t: "ul",
+        x: [
+          "La AFP liquida las cuotas necesarias al **valor cuota del día en que es notificada** y paga en la cuenta indicada por el tribunal dentro de **cinco días hábiles**; si no cumple, responde **solidariamente** de la deuda dentro de esos topes.",
+          "Lo pagado **no constituye renta ni remuneración** para ningún efecto legal y la AFP no puede cobrar comisiones ni descuentos sobre ese monto.",
+          "**Excepción**: si el deudor ya recibe una pensión de **vejez o invalidez** del sistema del DL 3.500, la deuda no puede pagarse con su cuenta de capitalización individual.",
+        ],
+      },
+      { t: "h2", x: "Si el deudor tiene más de un hijo con pensión impaga" },
+      {
+        t: "p",
+        x: "Al iniciar la búsqueda, el tribunal revisa si el mismo alimentante debe pensiones a otras personas. Si es así, todas las deudas se conocen en **un solo proceso** ante el tribunal de la causa vigente más antigua, que **prorratea** los fondos encontrados entre los distintos alimentarios. Los que no pidieron el procedimiento también reciben su parte si tienen al menos **una mensualidad adeudada**. Con fondos bancarios, el pago íntegro no puede exceder de **veinticinco días hábiles** desde el inicio de la investigación.",
+      },
+      { t: "h2", x: "Otros efectos de la Ley 21.484 que conviene conocer" },
+      {
+        t: "ul",
+        x: [
+          "**Rebaja o cese bloqueados**: el tribunal debe declarar **inadmisible** la demanda de rebaja o cese de la pensión si el deudor tiene inscripción vigente en el Registro Nacional de Deudores, salvo antecedentes calificados. Quien piense [rebajar la pensión](/blog/como-rebajar-la-pension-de-alimentos) debe hacerlo antes de acumular deuda.",
+          "**Garantías de cumplimiento**: en el inciso primero del art. 10 de la Ley 14.908, que trata de las garantías que el juez puede exigir al deudor para asegurar el pago, la expresión «podrá también» fue reemplazada por «deberá».",
+          "**Registro de Prófugos**: el deudor declarado rebelde con orden de arresto vigente se incorpora al Registro Nacional de Prófugos de la Justicia (Ley 20.593).",
+          "**Sin derecho a pedir alimentos al hijo**: el padre o la madre que no haya pagado una pensión judicialmente decretada no puede, a su vez, demandar alimentos a ese hijo (art. 324 del Código Civil).",
+          "**Candidaturas**: no pueden ser candidatos a gobernador regional, consejero regional, alcalde o concejal quienes tengan inscripción vigente en el Registro de Deudores.",
+        ],
+      },
+      { t: "h2", x: "Qué hacer si te deben la pensión" },
+      {
+        t: "p",
+        x: "El orden práctico es: pedir la **liquidación** de la deuda en la causa, solicitar que se apliquen el art. 16 N° 3 y el procedimiento de los arts. 19 quáter y siguientes, y — si el banco no alcanza y ya hay tres pensiones impagas — pedir expresamente el pago con la cuenta de la AFP, que no se activa sola sino **a solicitud de la parte alimentaria**. Mantén a mano el RIT de la causa y una cuenta bancaria a tu nombre o del hijo para recibir los pagos. Si estás en la etapa anterior, sin saber todavía por dónde partir, esta guía sobre [qué hacer cuando no te pagan la pensión de alimentos](https://cuncun.cl/guias/no-pagan-la-pension-de-alimentos-que-hacer) ordena los primeros pasos, y la de [qué pasa si no se paga la pensión](/blog/que-pasa-si-no-pago-la-pension-de-alimentos) resume el resto de los apremios disponibles.",
+      },
+      {
+        t: "p",
+        x: "Si eres el **deudor**, conviene saber que la búsqueda de fondos es reservada y que la retención se notifica primero al banco: no hay forma práctica de anticiparse retirando el dinero. Lo razonable es regularizar con un **acuerdo de pago serio y suficiente** aprobado por el tribunal, o pedir la rebaja de la pensión **antes** de quedar inscrito en el Registro, cuando todavía es admisible.",
+      },
+    ],
+    faq: [
+      {
+        q: "¿Me pueden sacar plata del banco por deuda de pensión de alimentos?",
+        a: "Sí. Con la deuda liquidada, el tribunal investiga bajo reserva las cuentas bancarias, el APV y las inversiones del deudor, retiene los fondos hasta el monto de la deuda y ordena transferirlos a la cuenta del alimentario (arts. 16 N° 3 y 19 quáter de la Ley 14.908, introducidos por la Ley 21.484).",
+      },
+      {
+        q: "¿Se puede pagar la deuda de alimentos con los fondos de la AFP?",
+        a: "Sí, de forma extraordinaria: si se deben al menos tres pensiones y los fondos bancarios no existen o no alcanzan, la parte alimentaria puede pedir el pago con la cuenta obligatoria de la AFP del deudor, con un tope de 50%, 80% o 90% del saldo según cuántos años le falten para la edad de jubilación.",
+      },
+      {
+        q: "¿Qué pasa si el deudor ya está pensionado?",
+        a: "Si recibe una pensión de vejez o invalidez del sistema de AFP, la deuda no puede pagarse con su cuenta de capitalización individual. Sí pueden usarse otros fondos y los demás apremios de la Ley 14.908.",
+      },
+      {
+        q: "¿El deudor puede apelar la orden de pago?",
+        a: "No. El art. 19 octies de la Ley 14.908 establece que contra las resoluciones que ordenan el pago en este procedimiento no procede recurso alguno. Las objeciones deben hacerse antes, al discutir la liquidación de la deuda.",
+      },
+      {
+        q: "¿El deudor se entera de que le están buscando las cuentas?",
+        a: "La investigación del patrimonio es reservada, y la retención se notifica primero al banco o institución y solo después al deudor, para evitar que retire los fondos.",
+      },
+      {
+        q: "¿Sirven las deudas anteriores a mayo de 2023?",
+        a: "Para contar las mensualidades que habilitan el procedimiento se consideran solo las posteriores a la vigencia de la Ley 21.484, pero las pensiones adeudadas antes sí se incluyen en el monto total que se cobra.",
+      },
+    ],
+    related: [
+      "que-pasa-si-no-pago-la-pension-de-alimentos",
+      "registro-nacional-de-deudores",
+      "retencion-judicial-pension-alimentos-empleador",
+    ],
+    sources: [
+      { name: "Ley 21.484 sobre responsabilidad parental y pago efectivo de deudas de pensiones de alimentos — Ley Chile (BCN)", url: "https://www.bcn.cl/leychile/navegar?idNorma=1181003" },
+      { name: "Ley 14.908 sobre abandono de familia y pago de pensiones alimenticias, texto refundido en el DFL 1 de 2000 — Ley Chile (BCN)", url: "https://www.bcn.cl/leychile/navegar?idNorma=172986&idParte=8720734" },
+      { name: "Ley 21.389 que crea el Registro Nacional de Deudores de Pensiones de Alimentos — Ley Chile (BCN)", url: "https://www.bcn.cl/leychile/navegar?idNorma=1168463" },
+      { name: "Decreto Ley 3.500 de 1980, sistema de pensiones — Ley Chile (BCN)", url: "https://www.bcn.cl/leychile/navegar?idNorma=7147" },
+    ],
+  },
+  // ─────────────── WHATSAPP COMO PRUEBA EN JUICIOS DE FAMILIA ───────────────
+  {
+    slug: "whatsapp-como-prueba-juicio-de-familia",
+    title:
+      "WhatsApp como prueba en un juicio de familia: pensión de alimentos, cuidado personal y visitas",
+    metaTitle: "WhatsApp como prueba en un juicio de familia en Chile",
+    description:
+      "Cómo usar los chats de WhatsApp como antecedente en un juicio de pensión de alimentos, cuidado personal o relación directa y regular: qué aportan, cómo guardarlos completos, cómo se ofrecen en la audiencia y cuáles son sus límites.",
+    category: "Relación directa y regular",
+    datePublished: "2026-12-17",
+    dateModified: "2026-12-23",
+    readingMinutes: 8,
+    keywords: [
+      "whatsapp como prueba juicio de familia",
+      "chats de whatsapp prueba pensión de alimentos",
+      "pantallazos whatsapp tribunal de familia",
+      "prueba cuidado personal whatsapp",
+      "incumplimiento régimen de visitas prueba whatsapp",
+    ],
+    lead:
+      "Sí: los chats de WhatsApp **pueden presentarse como prueba** en un juicio de familia. La **Ley 19.968** permite probar los hechos pertinentes **por cualquier medio producido conforme a la ley** (art. 28) y el juez los valora según la **sana crítica** (art. 32). Sirven, por ejemplo, para mostrar gastos del hijo que el otro progenitor reconoce, visitas canceladas a última hora o acuerdos informales de pago. Pero un pantallazo aislado pesa poco: conviene guardar la **conversación completa**, con fechas y contexto, y entender que ningún respaldo técnico reemplaza la evaluación que hace el tribunal. Además, el chat debe ser **propio** u obtenido lícitamente: el juez excluye la prueba obtenida con infracción de garantías fundamentales (art. 31).",
+    stats: [
+      { label: "Libertad de prueba", value: "Cualquier medio producido conforme a la ley (art. 28, Ley 19.968)" },
+      { label: "Cómo se valora", value: "Sana crítica: lógica, máximas de experiencia y conocimientos científicamente afianzados (art. 32)" },
+      { label: "Exclusión de prueba", value: "Impertinente, sobreabundante o con infracción de garantías fundamentales (art. 31)" },
+      { label: "Cuándo se ofrece", value: "En la audiencia preparatoria, para rendirse en la audiencia de juicio" },
+      { label: "Límite constitucional", value: "Inviolabilidad de las comunicaciones privadas (art. 19 N° 5 de la Constitución)" },
+    ],
+    blocks: [
+      { t: "h2", x: "¿Sirven los chats de WhatsApp en un tribunal de familia?" },
+      {
+        t: "p",
+        x: "En la mayoría de los conflictos familiares, la comunicación entre los padres ocurre por WhatsApp: se coordinan las visitas, se piden plata para el colegio, se discuten los horarios y, muchas veces, se reconocen cosas que después se niegan en tribunales. Por eso no es raro que, al preparar una demanda de alimentos o de cuidado personal, la primera pregunta sea si esos mensajes «sirven».",
+      },
+      {
+        t: "p",
+        x: "La respuesta corta es que sí. Los procedimientos ante los juzgados de familia se rigen por la **libertad de prueba**: el art. 28 de la Ley 19.968 permite acreditar los hechos pertinentes por cualquier medio producido conforme a la ley. Un chat es, jurídicamente, un **documento electrónico**, y puede incorporarse como tal. Pero que sea admisible no significa que sea suficiente: el juez lo pondera junto con el resto de la prueba, sin una regla que le asigne un valor fijo.",
+      },
+      { t: "h2", x: "Qué pueden probar los chats según el tipo de juicio" },
+      {
+        t: "table",
+        head: ["Juicio", "Qué pueden ayudar a acreditar", "Ejemplo de mensaje útil"],
+        rows: [
+          ["Pensión de alimentos", "Gastos del hijo, aportes o falta de aportes, capacidad económica del alimentante", "«Te transfiero la mitad del colegio a fin de mes» o fotos de compras que el otro reconoce"],
+          ["Aumento o rebaja de la pensión", "Cambio en las necesidades del hijo o en los ingresos del alimentante", "Avisos de un nuevo trabajo, de un despido o de un tratamiento médico"],
+          ["Cuidado personal", "Quién se ocupa del día a día: salud, colegio, rutinas", "Coordinaciones con el colegio, controles médicos, retiros del jardín"],
+          ["Relación directa y regular", "Cumplimiento o incumplimiento del régimen, obstaculización", "Visitas canceladas a última hora, negativas a entregar al niño, reprogramaciones"],
+        ],
+      },
+      {
+        t: "p",
+        x: "En una [demanda de pensión de alimentos](/blog/pension-de-alimentos-chile), por ejemplo, la prueba central sigue siendo documental y objetiva: liquidaciones de sueldo, boletas, matrícula del colegio, cartolas. Los chats **complementan** esa prueba, mostrando por ejemplo que el otro progenitor sabía de un gasto y se comprometió a cubrirlo. En materia de [relación directa y regular](/blog/relacion-directa-y-regular-visitas), en cambio, los mensajes suelen ser la forma más directa de mostrar un patrón: diez cancelaciones en tres meses dicen más que cualquier declaración.",
+      },
+      { t: "h2", x: "Por qué un pantallazo aislado pesa poco" },
+      {
+        t: "p",
+        x: "El error más común es llegar a la audiencia con tres capturas recortadas. Una captura muestra solo una parte de la conversación, puede omitir lo que se dijo antes o después y es fácil de editar. Si la otra parte la **impugna** — diciendo que está sacada de contexto, que falta un mensaje o que nunca la escribió — el tribunal tendrá que decidir con muy poco respaldo. Por eso conviene que el chat llegue al juicio de forma que sea difícil discutir **qué se dijo y cuándo**.",
+      },
+      { t: "h2", x: "Cómo guardar los chats para que sirvan en el juicio" },
+      {
+        t: "ol",
+        x: [
+          "**Exporta la conversación completa**: WhatsApp permite exportar un chat como archivo de texto, con o sin archivos multimedia. Hazlo desde tu propio teléfono y guarda el archivo tal como se generó, sin abrirlo ni editarlo.",
+          "**Conserva el teléfono y no borres nada**: el equipo original puede ser necesario si se pide una pericia o una exhibición en la audiencia. No elimines mensajes «incómodos»: borrar selectivamente resta credibilidad.",
+          "**Haz capturas con fecha visible**, que muestren el nombre o número del contacto y la secuencia completa, no solo el mensaje que te favorece.",
+          "**Respalda la fecha y la integridad**: una opción es **certificar la conversación completa con fecha** ante un tercero que genere una huella digital del archivo y un sello de tiempo, de modo que después pueda verificarse que el chat no fue alterado desde ese momento.",
+          "**Ordena la prueba**: arma una cronología con los mensajes relevantes y su fecha. Al tribunal le sirve más un resumen claro con respaldo que cientos de páginas impresas sin orden.",
+        ],
+      },
+      {
+        t: "p",
+        x: "Si vas a respaldar la exportación, puedes [certificar la conversación completa con fecha](https://tintatech.com/es/herramientas/certificar-whatsapp) antes de presentar la demanda o la contestación. Ten claro qué acredita ese tipo de certificado: que el archivo **no ha cambiado** desde que se certificó (integridad) y **desde cuándo existe** (fecha). **No acredita la autoría**, es decir, no prueba por sí solo quién escribió cada mensaje ni que el número correspondiera a la otra parte; tampoco reemplaza a un notario ni a un perito. Y, como cualquier otra prueba, **es el tribunal de familia el que decide** si la admite y cuánto valor le da.",
+      },
+      {
+        t: "note",
+        x: "Si la otra parte niega haber escrito los mensajes, pueden ser útiles otros antecedentes que conecten el número con esa persona: que lo haya usado en el mismo juicio, en la mediación o con el colegio; testigos que reciban mensajes de ese número; o, en casos discutidos, una pericia informática al teléfono.",
+      },
+      { t: "h2", x: "Cómo se presentan los chats en el juicio" },
+      {
+        t: "p",
+        x: "En el procedimiento ordinario de familia, la prueba se **ofrece en la audiencia preparatoria** y se **rinde en la audiencia de juicio**. Por eso es importante tener la prueba ordenada antes de esa primera audiencia: lo que no se ofrece a tiempo, en principio, no podrá presentarse después. Normalmente los chats se acompañan como prueba documental — impresiones, archivo exportado, certificado si lo hay — y en la audiencia de juicio pueden exhibirse o leerse en sus partes pertinentes. Si se anticipa que la otra parte impugnará su autenticidad, puede ofrecerse además una pericia.",
+      },
+      {
+        t: "p",
+        x: "Antes del juicio, en las materias de alimentos y relación directa y regular hay que pasar por la [mediación familiar obligatoria](/blog/mediacion-familiar-chile). Lo que se dice en la mediación es confidencial, pero los mensajes que ya intercambiaron los padres fuera de ella siguen siendo prueba disponible.",
+      },
+      { t: "h2", x: "Límites: lo que no debes hacer con los chats" },
+      {
+        t: "ul",
+        x: [
+          "**No revises ni copies el teléfono ajeno**: la Constitución protege la inviolabilidad de las comunicaciones privadas (art. 19 N° 5). Mensajes obtenidos entrando sin permiso al celular o la cuenta del otro progenitor pueden ser excluidos (art. 31 de la Ley 19.968) y exponerte a otras consecuencias.",
+          "**No uses el celular del hijo para espiar**: además del problema de licitud, el juez considera el **interés superior del niño**, y exponerlo al conflicto suele jugar en contra.",
+          "**No edites ni recortes con intención**: si se descubre una captura manipulada, se pierde credibilidad en todo el juicio.",
+          "**No conviertas el chat en un campo de batalla**: escribir pensando en «generar prueba», con provocaciones o mensajes agresivos, puede terminar mostrando lo contrario de lo que buscabas. Los jueces leen el tono de ambas partes.",
+          "**Cuida a los terceros**: si el chat incluye datos de otras personas (parejas nuevas, familiares), aporta solo lo pertinente.",
+        ],
+      },
+      { t: "h2", x: "Consejos prácticos según tu situación" },
+      {
+        t: "p",
+        x: "Si estás **demandando alimentos**, usa los chats para mostrar gastos reconocidos, promesas de pago incumplidas y señales de la capacidad económica del otro (un viaje, un auto nuevo), pero acompáñalos siempre con documentos. Si eres el **alimentante** y pagas en efectivo o por transferencia sin un acuerdo aprobado, los mensajes en que la otra parte reconoce los pagos pueden ser relevantes, aunque lo más seguro es pagar por la vía que el tribunal fije.",
+      },
+      {
+        t: "p",
+        x: "En juicios de [cuidado personal](/blog/cuidado-personal-de-los-hijos), lo que más pesa es quién ha estado presente en la vida diaria del niño. Los chats con el otro progenitor, con el colegio o con el pediatra pueden mostrar esa dedicación, pero el tribunal también considerará informes del consejo técnico, la opinión del niño según su edad y madurez, y otros antecedentes. En **relación directa y regular**, guarda los mensajes con cancelaciones, atrasos y negativas a entregar al niño, y anota la fecha de cada episodio: un registro ordenado facilita pedir el cumplimiento o la modificación del régimen.",
+      },
+    ],
+    faq: [
+      {
+        q: "¿Los pantallazos de WhatsApp sirven como prueba en un juicio de pensión de alimentos?",
+        a: "Sí, pueden presentarse como prueba documental, porque en los juicios de familia rige la libertad de prueba (art. 28 de la Ley 19.968). Pero un pantallazo aislado pesa poco: conviene exportar la conversación completa, conservar el teléfono y acompañarla con documentos como boletas, matrículas o liquidaciones de sueldo.",
+      },
+      {
+        q: "¿Qué pasa si la otra parte dice que los mensajes son falsos?",
+        a: "El juez valora la prueba según la sana crítica. Ayuda haber guardado la conversación completa, contar con un respaldo de integridad y fecha, y tener antecedentes que vinculen el número con esa persona. En casos discutidos puede ofrecerse una pericia informática.",
+      },
+      {
+        q: "¿Un certificado del chat prueba quién lo escribió?",
+        a: "No. Un certificado de este tipo acredita la integridad del archivo (que no cambió) y su fecha, mediante una huella digital y un sello de tiempo de un tercero. No acredita la autoría ni reemplaza a un notario o perito, y la admisibilidad y el valor de la prueba los decide el tribunal de familia.",
+      },
+      {
+        q: "¿Puedo presentar mensajes que saqué del celular de mi ex?",
+        a: "Es riesgoso. La Constitución protege la inviolabilidad de las comunicaciones privadas, y el juez de familia debe excluir la prueba obtenida con infracción de garantías fundamentales (art. 31 de la Ley 19.968). Usa solo conversaciones en las que tú participaste.",
+      },
+      {
+        q: "¿Cuándo tengo que presentar los chats?",
+        a: "En el procedimiento ordinario, la prueba se ofrece en la audiencia preparatoria y se rinde en la audiencia de juicio. Conviene tenerla ordenada desde antes de la primera audiencia.",
+      },
+      {
+        q: "¿Sirven los chats para probar que no se cumplen las visitas?",
+        a: "Sí. Los mensajes con cancelaciones, atrasos o negativas a entregar al niño ayudan a mostrar un patrón de incumplimiento u obstaculización del régimen de relación directa y regular, especialmente si se acompañan de un registro con fechas.",
+      },
+    ],
+    related: [
+      "relacion-directa-y-regular-visitas",
+      "cuidado-personal-de-los-hijos",
+      "pension-de-alimentos-chile",
+    ],
+    sources: [
+      { name: "Ley 19.968 que crea los Tribunales de Familia — Ley Chile (BCN)", url: "https://www.bcn.cl/leychile/navegar?idLey=19968" },
+      { name: "Ley 14.908 sobre abandono de familia y pago de pensiones alimenticias, texto refundido en el DFL 1 de 2000 — Ley Chile (BCN)", url: "https://www.bcn.cl/leychile/navegar?idNorma=172986&idParte=8720734" },
+      { name: "Código Civil (cuidado personal y relación directa y regular) — Ley Chile (BCN)", url: "https://www.bcn.cl/leychile/navegar?idNorma=172986" },
     ],
   },
 ];

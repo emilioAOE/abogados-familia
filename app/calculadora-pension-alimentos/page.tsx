@@ -425,7 +425,7 @@ export default function CalculadoraPage() {
             <ul className="space-y-1.5">
               <li>
                 <a
-                  href="https://www.bcn.cl/leychile/navegar?idNorma=27977"
+                  href="https://www.bcn.cl/leychile/navegar?idNorma=172986&amp;idParte=8720734"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-sm text-accent-dark underline underline-offset-2 hover:text-primary"
