@@ -3113,6 +3113,172 @@ export const posts: Post[] = [
       { name: "Código Civil (cuidado personal y relación directa y regular) — Ley Chile (BCN)", url: "https://www.bcn.cl/leychile/navegar?idNorma=172986" },
     ],
   },
+  // ─────────────── DEMANDA DE ALIMENTOS A LOS ABUELOS ───────────────
+  {
+    slug: "demandar-alimentos-a-los-abuelos-chile",
+    title:
+      "Demandar alimentos a los abuelos en Chile: cuándo procede, en qué orden y qué hay que probar",
+    metaTitle: "Demandar alimentos a los abuelos en Chile: cuándo procede",
+    description:
+      "Los abuelos pueden ser demandados de alimentos si los padres faltan o lo que aportan no alcanza. Revisa el orden del artículo 232 del Código Civil, qué hay que probar, la mediación previa y qué hacer si el padre simplemente no paga.",
+    category: "Pensión de alimentos",
+    datePublished: "2026-12-24",
+    dateModified: "2026-12-24",
+    readingMinutes: 7,
+    keywords: [
+      "demandar alimentos a los abuelos",
+      "pensión de alimentos abuelos chile",
+      "artículo 232 código civil",
+      "abuelos paternos pensión de alimentos",
+      "qué hacer si el padre no paga la pensión abuelos",
+    ],
+    lead:
+      "Sí, en Chile se puede demandar alimentos a los abuelos, pero su obligación es **subsidiaria**: solo nace cuando los padres **faltan** o lo que aportan es **insuficiente** (art. 232 del Código Civil). Si el que no provee es uno solo de los padres, responden primero **los abuelos de esa línea** y, en subsidio, los de la otra. La **Ley 14.908** agrega que se puede recurrir a ellos cuando los alimentos ya decretados **no se pagan o no alcanzan** (art. 3). Antes de demandar hay que pasar por **mediación**, y en el juicio se deben probar las necesidades del niño, la falta o insuficiencia del padre o madre y la capacidad económica de los abuelos.",
+    stats: [
+      { label: "Norma central", value: "Art. 232 del Código Civil" },
+      { label: "Tipo de obligación", value: "Subsidiaria: primero responden los padres" },
+      { label: "Quién responde primero", value: "Los abuelos de la línea del padre o madre que no provee" },
+      { label: "Si la pensión no se paga", value: "Art. 3 de la Ley 14.908 permite demandar a los abuelos" },
+      { label: "Trámite previo", value: "Mediación familiar obligatoria" },
+      { label: "Tope de la pensión", value: "50% de las rentas de quien paga (art. 7 de la Ley 14.908)" },
+    ],
+    blocks: [
+      { t: "h2", x: "Qué dice el artículo 232 del Código Civil" },
+      {
+        t: "p",
+        x: "Mantener a los hijos corresponde en primer lugar a sus padres. Los abuelos entran después, y solo en los casos que describe el art. 232: «La obligación de alimentar al hijo que carece de bienes pasa, por la falta o insuficiencia de ambos padres, a sus abuelos, por una y otra línea conjuntamente. En caso de insuficiencia de uno de los padres, la obligación indicada precedentemente pasará en primer lugar a los abuelos de la línea del padre o madre que no provee; y en subsidio de éstos a los abuelos de la otra línea».",
+      },
+      {
+        t: "p",
+        x: "De ahí salen las tres condiciones básicas: que el niño **no tenga bienes propios** con los que mantenerse, que exista **falta o insuficiencia** de uno o ambos padres, y que se respete el **orden** entre las dos líneas de abuelos. La demanda no es una forma de elegir al familiar con más dinero.",
+      },
+      { t: "h2", x: "A qué abuelos se demanda primero" },
+      {
+        t: "table",
+        head: ["Situación", "Quién responde"],
+        rows: [
+          ["Faltan ambos padres, o lo que aportan los dos no alcanza", "Los abuelos maternos y paternos, conjuntamente"],
+          ["El padre no provee lo suficiente", "Primero los abuelos paternos; en subsidio, los maternos"],
+          ["La madre no provee lo suficiente", "Primero los abuelos maternos; en subsidio, los paternos"],
+        ],
+      },
+      {
+        t: "p",
+        x: "Un ejemplo hipotético: una madre vive con su hija y cubre buena parte de los gastos, mientras el padre no aporta. En ese caso corresponde dirigirse primero contra los **abuelos paternos**. Los maternos solo quedarían obligados si los paternos faltan o tampoco pueden cubrir lo necesario.",
+      },
+      {
+        t: "p",
+        x: "Cuando hay varios obligados del mismo grado, el juez **distribuye la obligación en proporción a sus facultades** (art. 326 del Código Civil). Dos abuelos demandados no pagan necesariamente la mitad cada uno: depende de los medios de cada cual.",
+      },
+      { t: "h2", x: "Qué hay que probar" },
+      {
+        t: "ul",
+        x: [
+          "**El parentesco**: certificados de nacimiento del niño y del padre o madre cuya línea se demanda.",
+          "**Las necesidades del niño**: colegio, salud, arriendo, alimentación, transporte. Sirven boletas, contratos, matrículas e informes médicos.",
+          "**La falta o insuficiencia del padre o madre**: por ejemplo, certificado de defunción, antecedentes de que no tiene ingresos, la pensión fijada y su monto, o la **liquidación** que muestra lo impago.",
+          "**Lo que aporta quien vive con el niño**: ayuda a mostrar qué parte de los gastos queda sin cubrir.",
+          "**La capacidad económica de los abuelos**: sueldos, jubilaciones, arriendos o propiedades. Se puede pedir al tribunal que oficie a las instituciones que tengan esa información.",
+        ],
+      },
+      {
+        t: "p",
+        x: "El punto más discutido suele ser el tercero. Como el art. 232 usa conceptos amplios («falta» e «insuficiencia»), conviene revisar [cómo han resuelto los tribunales las demandas basadas en el artículo 232 del Código Civil](https://constitucionalai.com/normas/codigo-civil/232) antes de definir la estrategia y la prueba. Cada causa se decide según sus propios antecedentes, así que un fallo anterior orienta, pero no asegura el mismo resultado.",
+      },
+      {
+        t: "note",
+        x: "La prueba se ofrece en la [audiencia preparatoria](/blog/audiencia-preparatoria-juicio-de-familia-como-prepararte). Llega con la lista de documentos, testigos y oficios ya definida.",
+      },
+      { t: "h2", x: "¿Y si el padre puede pagar, pero simplemente no paga?" },
+      {
+        t: "p",
+        x: "Es la duda más frecuente. El art. 3 de la Ley 14.908 la aborda: cuando los alimentos decretados **no fueren pagados** o **no fueren suficientes** para las necesidades del hijo, se puede demandar a los abuelos conforme al art. 232. Por lo tanto, no es indispensable que el padre sea insolvente: una pensión fijada que no se paga también abre esta vía.",
+      },
+      {
+        t: "p",
+        x: "Aun así, es previsible que los abuelos aleguen que primero debe cobrarse al padre. Por eso conviene mostrar que el incumplimiento es real y que se intentó cobrar. Un orden razonable es este:",
+      },
+      {
+        t: "ol",
+        x: [
+          "**Si todavía no hay pensión fijada**, partir por la [demanda de alimentos contra el padre o la madre](/blog/pension-de-alimentos-chile), salvo que haya fallecido o exista otra razón que lo impida.",
+          "**Si hay pensión y no se paga**, pedir la **liquidación de la deuda** en la misma causa: deja constancia oficial de lo adeudado.",
+          "**Usar las herramientas de cobro**: la [retención por el empleador](/blog/retencion-judicial-pension-alimentos-empleador), los [apremios por no pago](/blog/que-pasa-si-no-pago-la-pension-de-alimentos) y el [cobro con cuentas bancarias y fondos de la AFP](/blog/cobro-deuda-pension-alimentos-cuentas-bancarias-afp).",
+          "**Si el cobro no da resultado o no alcanza**, evaluar la demanda contra los abuelos con esos antecedentes.",
+        ],
+      },
+      {
+        t: "p",
+        x: "Demandar a los abuelos **no libera al padre o madre** que incumple. Su deuda acumulada sigue siendo suya y se puede seguir cobrando. Lo que se pide a los abuelos es una pensión propia: en general, los alimentos se deben **desde la primera demanda** (art. 331 del Código Civil), por lo que esta vía no está pensada para traspasarles las cuotas atrasadas del hijo.",
+      },
+      { t: "h2", x: "Mediación previa y pasos de la demanda" },
+      {
+        t: "p",
+        x: "Las causas de alimentos deben pasar por mediación antes de la demanda (art. 106 de la Ley 19.968). Como aquí los demandados son los abuelos, lo prudente es que la [mediación familiar](/blog/mediacion-familiar-chile) se pida **citándolos a ellos**, y no apoyarse solo en el acta de una mediación anterior con el padre. También es una buena oportunidad para acordar un aporte acotado, como pagar el colegio o el plan de salud.",
+      },
+      {
+        t: "ol",
+        x: [
+          "**Pide la mediación** e indica los datos de los abuelos que serán citados.",
+          "**Si hay acuerdo**, el acta se envía al tribunal; una vez aprobada, vale como sentencia.",
+          "**Si no hay acuerdo**, con el acta de mediación frustrada se presenta la demanda ante el Tribunal de Familia. Si el hijo es menor de edad, actúa en su nombre quien lo representa, normalmente el padre o madre con quien vive.",
+          "**Solicita alimentos provisorios** en la misma demanda, para que el juez se pronuncie sobre una pensión mientras dura el juicio (art. 4 de la Ley 14.908).",
+        ],
+      },
+      { t: "h2", x: "Cuánto pueden tener que pagar los abuelos" },
+      {
+        t: "p",
+        x: "No hay una tabla especial. El juez considera las **facultades del deudor y sus circunstancias domésticas** (art. 329 del Código Civil): ingresos, gastos de salud, deudas y otras personas a su cargo. Rige además el tope del **50% de las rentas** de quien paga. En cambio, la presunción de que el alimentante tiene medios para pagar el mínimo legal está redactada para la demanda contra el **padre o la madre**, por lo que no conviene dar por hecho que se aplicará igual a los abuelos: hay que probar su capacidad.",
+      },
+      { t: "h2", x: "Si eres el abuelo o la abuela demandada" },
+      {
+        t: "ul",
+        x: [
+          "**No ignores la citación ni la demanda**: si no compareces, el juicio puede seguir sin tu versión.",
+          "**Revisa el orden**: si el que no provee es de la otra línea, los abuelos de esa línea responden antes.",
+          "**Reúne tus antecedentes**: liquidación de pensión o sueldo, gastos médicos, arriendo o dividendo y cargas familiares.",
+          "**Aporta lo que sepas del padre o madre obligado**: dónde trabaja o qué bienes tiene puede ser relevante para discutir si existe insuficiencia.",
+          "**Si cambian tus circunstancias**, puedes pedir la [rebaja de la pensión](/blog/como-rebajar-la-pension-de-alimentos).",
+        ],
+      },
+      {
+        t: "p",
+        x: "El contacto con los nietos se rige por reglas propias. Pagar o no pagar alimentos no es una moneda de cambio: si a los abuelos se les impide verlos, pueden pedir un régimen de [relación directa y regular](/blog/relacion-directa-y-regular-visitas).",
+      },
+    ],
+    faq: [
+      {
+        q: "¿Puedo demandar directamente a los abuelos sin demandar antes al padre?",
+        a: "La obligación de los abuelos es subsidiaria, así que hay que acreditar la falta o insuficiencia del padre o madre. Si falleció, eso se prueba con el certificado de defunción. Si está vivo y no hay pensión fijada, lo habitual es partir por demandarlo a él.",
+      },
+      {
+        q: "¿Los abuelos paternos deben pagar si el padre no paga la pensión?",
+        a: "Pueden ser demandados. El art. 3 de la Ley 14.908 permite recurrir a los abuelos cuando los alimentos decretados no se pagan o no alcanzan, y el art. 232 del Código Civil pone primero a los de la línea del padre o madre que no provee. No es automático: requiere una demanda y una resolución judicial o un acuerdo aprobado.",
+      },
+      {
+        q: "¿Los abuelos tienen que pagar la deuda atrasada de su hijo?",
+        a: "La deuda acumulada corresponde al padre o madre que no pagó, y se puede seguir cobrando contra él o ella. Lo que se demanda a los abuelos es una pensión propia, que en general se debe desde la primera demanda (art. 331 del Código Civil).",
+      },
+      {
+        q: "¿Se puede demandar a un abuelo jubilado?",
+        a: "Sí, estar jubilado no lo excluye por sí solo. El juez considera sus ingresos, su salud, sus gastos y sus cargas, y la pensión no puede superar el 50% de sus rentas.",
+      },
+      {
+        q: "¿Es obligatoria la mediación para demandar a los abuelos?",
+        a: "Sí, por regla general las causas de alimentos requieren mediación previa (art. 106 de la Ley 19.968). Lo prudente es citar a los mismos abuelos que se demandará. Si no hay acuerdo, el acta de mediación frustrada permite presentar la demanda.",
+      },
+    ],
+    related: [
+      "pension-de-alimentos-chile",
+      "que-pasa-si-no-pago-la-pension-de-alimentos",
+      "mediacion-familiar-chile",
+    ],
+    sources: [
+      { name: "Código Civil, arts. 232, 326, 329 y 331 — Ley Chile (BCN)", url: "https://www.bcn.cl/leychile/navegar?idNorma=172986" },
+      { name: "Ley 14.908 sobre abandono de familia y pago de pensiones alimenticias, texto refundido en el DFL 1 de 2000 — Ley Chile (BCN)", url: "https://www.bcn.cl/leychile/navegar?idNorma=172986&idParte=8720734" },
+      { name: "Ley 19.968 que crea los Tribunales de Familia — Ley Chile (BCN)", url: "https://www.bcn.cl/leychile/navegar?idLey=19968" },
+    ],
+  },
 ];
 
 export function getPost(slug: string): Post | undefined {
